@@ -1,8 +1,9 @@
 {
- "service": "online",
+ "service": "offline",
  "open": [
   "bootybay",
   "brm",
+  "gadgetzan",
   "lightshope",
   "stormwind"
  ],
@@ -31,7 +32,9 @@
  "desk": "Voidtaxi Booking",
  "done": [
   "01dcdda93d8f:1795906336",
-  "0ec3dca9e674:1795906496"
+  "0ec3dca9e674:1795906496",
+  "23a851c21989:1795906610",
+  "eefd487ca9fa:1795906617"
  ],
- "updated": "2026-11-28T22:56:21+00:00"
+ "updated": "2026-11-28T22:57:40+00:00"
 }
