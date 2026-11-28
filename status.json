@@ -1,7 +1,8 @@
 {
  "service": "offline",
  "open": [
-  "darnassus"
+  "darnassus",
+  "stormwind"
  ],
  "prices": {
   "bootybay": "2g",
@@ -24,5 +25,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T21:04:36+00:00"
+ "updated": "2026-11-28T21:05:40+00:00"
 }
