@@ -3,8 +3,7 @@
  "open": [
   "brm",
   "hyjal",
-  "ironforge",
-  "moonglade"
+  "ironforge"
  ],
  "prices": {
   "bootybay": "2g",
@@ -29,5 +28,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T21:44:23+00:00"
+ "updated": "2026-11-28T21:49:41+00:00"
 }
