@@ -1,6 +1,7 @@
 {
  "service": "offline",
  "open": [
+  "darnassus",
   "hyjal"
  ],
  "prices": {
@@ -24,5 +25,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T20:36:46+00:00"
+ "updated": "2026-11-28T20:37:51+00:00"
 }
