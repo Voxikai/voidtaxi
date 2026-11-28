@@ -1,7 +1,8 @@
 {
  "service": "offline",
  "open": [
-  "brm"
+  "brm",
+  "lightshope"
  ],
  "prices": {
   "bootybay": "2g",
@@ -27,5 +28,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T21:58:50+00:00"
+ "updated": "2026-11-28T21:59:54+00:00"
 }
