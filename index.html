@@ -407,15 +407,15 @@ const LINES = [
   { id: "sb", name: "Sleeping Bag Line", c: "var(--void)", note: "the quest chain, in order",
     stops: [["sbarrens", "South Barrens"], ["stonetalon", "Stonetalon"], ["loch", "Loch Modan Dam"], ["thoradin", "Thoradin's Wall"]] },
   { id: "ek", name: "Eastern Kingdoms", c: "var(--ek)", note: "north to south",
-    stops: [["lightshope", "Light's Hope Chapel"], ["dalaran", "Dalaran"], ["thorium", "Thorium Point"], ["stormwind", "Stormwind"], ["bootybay", "Booty Bay"]] },
+    stops: [["lightshope", "Light's Hope Chapel"], ["dalaran", "Dalaran"], ["brm", "Blackrock Mountain"], ["stormwind", "Stormwind"], ["bootybay", "Booty Bay"]] },
   { id: "kal", name: "Kalimdor", c: "var(--kal)", note: "north to south",
     stops: [["darnassus", "Darnassus"], ["moonglade", "Moonglade"], ["everlook", "Everlook"], ["hyjal", "Hyjal (North FP)"], ["nijel", "Nijel's Point"], ["diremaul", "Dire Maul North"], ["theramore", "Theramore"], ["gadgetzan", "Gadgetzan"]] },
 ];
 // Standard prices (Voidtaxi Sync only publishes prices changed in game; those replace these).
-const PRICE = { chain: "3g", everlook: "1.5g", hyjal: "2g", lightshope: "1.5g", thorium: "1.5g", diremaul: "1.5g" };
+const PRICE = { chain: "3g", everlook: "1.5g", hyjal: "2g", lightshope: "1.5g", brm: "2g", diremaul: "1.5g" };
 const BASE_PRICE = "75s";
 const ALIASES = { darnassus: ["darnassus", "darn", "teldrassil"], moonglade: ["moonglade", "nighthaven"], loch: ["loch modan", "loch"], theramore: ["theramore", "theramore isle", "dustwallow", "dustwallow marsh"], lightshope: ["light's hope chapel", "light's hope", "lhc"],
-  hyjal: ["hyjal", "hyjal north", "nordrassil", "mount hyjal"], diremaul: ["dire maul", "dm"], thorium: ["thorium point", "searing gorge"], stormwind: ["stormwind", "sw"] };
+  hyjal: ["hyjal", "hyjal north", "nordrassil", "mount hyjal"], diremaul: ["dire maul", "dm"], brm: ["blackrock mountain", "blackrock", "brm", "brd", "ubrs", "lbrs", "mc", "bwl", "thorium point", "searing gorge"], stormwind: ["stormwind", "sw"] };
 
 const norm = s => String(s || "").toLowerCase().replace(/^\(sb\)\s*/, "").replace(/[^a-z0-9]/g, "");
 const byKey = {};
@@ -441,7 +441,7 @@ const POS = {
   nijel: [480, 1125],
   theramore: [983, 1452], gadgetzan: [917, 1748],
   darnassus: [310, 185], moonglade: [800, 410], everlook: [963, 492], hyjal: [835, 590], diremaul: [471, 1446],
-  lightshope: [3240, 485], thorium: [2857, 1289], stormwind: [2690, 1470],
+  lightshope: [3240, 485], brm: [2870, 1362], stormwind: [2690, 1470],
 };
 const SB = new Set(["sbarrens", "stonetalon", "loch", "thoradin"]);
 // Sleeping Bag window: bag stops book only in the first 10 minutes of each hour while we're online.
