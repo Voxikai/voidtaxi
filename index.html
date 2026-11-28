@@ -531,8 +531,11 @@ function initMap() {
   sbCard.addTo(map);
   map.on("popupopen", () => map.getContainer().classList.add("card-open"));
   map.on("popupclose", () => map.getContainer().classList.remove("card-open"));
-  for (const l of LINES) for (const [id, name] of l.stops) {
-    const p = POS[id]; if (!p) continue;
+  for (const l of LINES) for (const [id, name] of l.stops) addPin(id, name);
+}
+function addPin(id, name) {
+  {
+    const p = POS[id]; if (!p || !map) return;
     const m = L.marker([MAP_H - p[1], p[0]], { icon: L.divIcon({ className: "", html: '<div class="pin"></div>', iconSize: [22, 22] }), keyboard: true, title: name, alt: name });
     m.bindTooltip(esc(name), { direction: "top", offset: [0, -12], className: "vt-tip" });
     m.bindPopup(() => cardHtml(id), { className: "vt-pop", offset: [0, -8], autoPanPadding: [16, 16], autoPanPaddingBottomRight: [16, 40], maxWidth: 290, keepInView: true });
@@ -540,6 +543,46 @@ function initMap() {
     m.on("popupclose", () => { if (picked === id) picked = null; renderPins(); });
     m.addTo(map);
     markers[id] = m;
+  }
+}
+
+// Stops the crew made or removed in game (/vtd station <new name>, /vtd removestop), from Voidtaxi Sync.
+// New stops get a pin from their in-game world position, mapped onto this picture using the known stops.
+let stopsSig = "";
+function applyStops(info) {
+  if (!info || typeof info !== "object") return;
+  const sig = JSON.stringify([info.made, info.gone]);
+  if (sig === stopsSig) return;
+  stopsSig = sig;
+  const gone = new Set(info.gone || []);
+  for (const l of LINES) l.stops = l.stops.filter(([id]) => !gone.has(id));
+  for (const id of gone) { if (markers[id]) { markers[id].remove(); delete markers[id]; } }
+  const world = info.world || {}, made = info.made || {};
+  const fit = {};
+  const solve = c => {
+    if (fit[c] !== undefined) return fit[c];
+    const pts = Object.keys(POS).filter(id => world[id] && world[id][0] === c && !made[id]);
+    if (pts.length < 3) return (fit[c] = null);
+    const col = k => { // least squares: pixel = a*x + b*y + d
+      const M = [[0,0,0],[0,0,0],[0,0,0]], v = [0,0,0];
+      for (const id of pts) { const r = [world[id][1], world[id][2], 1], t = POS[id][k];
+        for (let i = 0; i < 3; i++) { v[i] += r[i] * t; for (let j = 0; j < 3; j++) M[i][j] += r[i] * r[j]; } }
+      const det = m => m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1]) - m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0]) + m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0]);
+      const D = det(M); if (!D) return null;
+      return [0,1,2].map(i => det(M.map((row, r) => row.map((x, j) => j === i ? v[r] : x))) / D);
+    };
+    const a = col(0), b = col(1);
+    return (fit[c] = a && b ? [a, b] : null);
+  };
+  let extra = LINES.find(l => l.id === "more");
+  for (const [id, name] of Object.entries(made)) {
+    if (gone.has(id) || names[id]) continue;
+    const w = world[id], f = w && solve(w[0]);
+    if (f) POS[id] = [Math.round(f[0][0]*w[1] + f[0][1]*w[2] + f[0][2]), Math.round(f[1][0]*w[1] + f[1][1]*w[2] + f[1][2])];
+    if (!extra) { extra = { id: "more", name: "More stops", c: "var(--muted)", note: "new", stops: [] }; LINES.push(extra); }
+    extra.stops.push([id, name]);
+    names[id] = name; byKey[norm(name)] = id; byKey[id] = id;
+    addPin(id, name);
   }
 }
 
@@ -705,6 +748,7 @@ async function loadStatus() {
       if (!r.ok) throw new Error(r.status);
       d = await r.json();
     }
+    try { applyStops(d.stops); } catch {}
     // Online/offline is your switch in the addon: online shows every stop as open.
     offline = d.service === "offline" || d.service === "standby";
     standby = d.service === "standby";
