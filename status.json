@@ -2,7 +2,6 @@
  "service": "offline",
  "open": [
   "brm",
-  "hyjal",
   "ironforge"
  ],
  "prices": {
@@ -28,5 +27,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T21:49:41+00:00"
+ "updated": "2026-11-28T21:55:28+00:00"
 }
