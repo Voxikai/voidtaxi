@@ -1,8 +1,7 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
   "bootybay",
-  "ironforge",
   "stormwind"
  ],
  "prices": {
@@ -29,5 +28,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T22:49:29+00:00"
+ "updated": "2026-11-28T22:50:35+00:00"
 }
