@@ -3,7 +3,8 @@
  "open": [
   "brm",
   "lightshope",
-  "sbarrens"
+  "sbarrens",
+  "stonetalon"
  ],
  "prices": {
   "bootybay": "2g",
@@ -29,5 +30,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T22:00:58+00:00"
+ "updated": "2026-11-28T22:02:03+00:00"
 }
