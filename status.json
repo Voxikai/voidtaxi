@@ -4,7 +4,6 @@
   "bootybay",
   "darnassus",
   "ironforge",
-  "moonglade",
   "stormwind"
  ],
  "prices": {
@@ -31,5 +30,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T22:46:52+00:00"
+ "updated": "2026-11-28T22:48:26+00:00"
 }
