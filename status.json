@@ -1,5 +1,5 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
   "bootybay",
   "brm",
@@ -33,5 +33,5 @@
   "01dcdda93d8f:1795906336",
   "0ec3dca9e674:1795906496"
  ],
- "updated": "2026-11-28T22:55:17+00:00"
+ "updated": "2026-11-28T22:56:21+00:00"
 }
