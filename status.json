@@ -1,7 +1,8 @@
 {
- "service": "online",
+ "service": "offline",
  "open": [
   "bootybay",
+  "lightshope",
   "stormwind"
  ],
  "prices": {
@@ -27,6 +28,8 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [],
- "updated": "2026-11-28T22:50:35+00:00"
+ "done": [
+  "01dcdda93d8f:1795906336"
+ ],
+ "updated": "2026-11-28T22:52:40+00:00"
 }
