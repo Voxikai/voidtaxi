@@ -5,7 +5,8 @@
   "lightshope",
   "loch",
   "sbarrens",
-  "stonetalon"
+  "stonetalon",
+  "thoradin"
  ],
  "prices": {
   "bootybay": "2g",
@@ -31,5 +32,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T22:03:08+00:00"
+ "updated": "2026-11-28T22:04:12+00:00"
 }
