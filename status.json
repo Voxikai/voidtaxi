@@ -2,12 +2,14 @@
  "service": "offline",
  "open": [
   "darnassus",
+  "moonglade",
   "stormwind"
  ],
  "prices": {
   "bootybay": "2g",
   "chain": "8g",
   "dalaran": "2g",
+  "darnassus": "2g",
   "diremaul": "3g",
   "everlook": "3g",
   "feralasfp": "2g",
@@ -15,6 +17,7 @@
   "hyjal": "4g",
   "lightshope": "3g",
   "loch": "2g",
+  "moonglade": "3g",
   "nijel": "2g",
   "sbarrens": "2g",
   "stonetalon": "2g",
@@ -25,5 +28,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T21:05:40+00:00"
+ "updated": "2026-11-28T21:20:10+00:00"
 }
