@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "darnassus",
   "hyjal",
   "ironforge",
   "moonglade",
@@ -30,5 +29,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-28T21:28:04+00:00"
+ "updated": "2026-11-28T21:31:36+00:00"
 }
