@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "dalaran",
-  "darnassus",
   "diremaul",
   "everlook",
   "gadgetzan",
@@ -185,5 +184,5 @@
   "ffbabecf6b6d:1795927577",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T05:19:26+00:00"
+ "updated": "2026-11-29T05:20:46+00:00"
 }
