@@ -2,7 +2,9 @@
  "service": "standby",
  "open": [
   "brm",
-  "everlook"
+  "everlook",
+  "hyjal",
+  "lightshope"
  ],
  "prices": {
   "bootybay": "2g",
@@ -28,7 +30,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "4e26ebf28c47:1795920532",
   "4e7c41d6e715:1795913892",
   "532b87a8e9cc:1795909204",
   "532b87a8e9cc:1795909695",
@@ -133,6 +134,7 @@
   "bb60ec248e7c:1795923687",
   "bb60ec248e7c:1795924564",
   "bbdafc7a6c19:1795912998",
+  "bd56108055fd:1795925576",
   "bddc34cbc72f:1795910492",
   "bddc34cbc72f:1795911236",
   "bddc34cbc72f:1795912131",
@@ -179,5 +181,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T04:11:45+00:00"
+ "updated": "2026-11-29T04:13:06+00:00"
 }
