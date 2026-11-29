@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "brm",
   "dalaran",
   "darnassus",
   "diremaul",
@@ -186,5 +185,5 @@
   "ffbabecf6b6d:1795927577",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T05:03:58+00:00"
+ "updated": "2026-11-29T05:05:19+00:00"
 }
