@@ -1,6 +1,7 @@
 {
  "service": "offline",
  "open": [
+  "diremaul",
   "everlook",
   "hyjal",
   "lightshope",
@@ -47,5 +48,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T21:14:15+00:00"
+ "updated": "2026-11-29T21:16:47+00:00"
 }
