@@ -3,8 +3,7 @@
  "open": [
   "brm",
   "everlook",
-  "gadgetzan",
-  "theramore"
+  "gadgetzan"
  ],
  "prices": {
   "bootybay": "2g",
@@ -181,5 +180,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T04:01:02+00:00"
+ "updated": "2026-11-29T04:10:07+00:00"
 }
