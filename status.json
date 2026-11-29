@@ -3,8 +3,7 @@
  "open": [
   "dalaran",
   "gadgetzan",
-  "sbarrens",
-  "theramore"
+  "sbarrens"
  ],
  "prices": {
   "bootybay": "2g",
@@ -181,5 +180,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T03:30:37+00:00"
+ "updated": "2026-11-29T03:36:40+00:00"
 }
