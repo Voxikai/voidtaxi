@@ -3,6 +3,7 @@
  "open": [
   "brm",
   "everlook",
+  "gadgetzan",
   "hyjal",
   "loch",
   "sbarrens",
@@ -33,9 +34,9 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "0c5a65de0b3e:1795908410",
   "0c5a65de0b3e:1795910228",
   "0d8fa0d794b8:1795911856",
+  "0eb2dadcdaca:1795915650",
   "0ec3dca9e674:1795906496",
   "0ec3dca9e674:1795910331",
   "0ec3dca9e674:1795913046",
@@ -184,5 +185,5 @@
   "fa8afdb6393b:1795908185",
   "ff632b4c82d9:1795910785"
  ],
- "updated": "2026-11-29T01:27:03+00:00"
+ "updated": "2026-11-29T01:28:09+00:00"
 }
