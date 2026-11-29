@@ -2,7 +2,6 @@
  "service": "offline",
  "open": [
   "loch",
-  "stonetalon",
   "thoradin"
  ],
  "prices": {
@@ -45,5 +44,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T16:46:48+00:00"
+ "updated": "2026-11-29T16:53:18+00:00"
 }
