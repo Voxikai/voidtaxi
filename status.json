@@ -1,9 +1,8 @@
 {
- "service": "online",
+ "service": "standby",
  "open": [
   "bootybay",
   "diremaul",
-  "everlook",
   "hyjal",
   "moonglade",
   "nijel",
@@ -34,9 +33,9 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "4e26ebf28c47:1795911973",
   "4e26ebf28c47:1795912125",
   "4e26ebf28c47:1795919368",
+  "4e26ebf28c47:1795920532",
   "4e7c41d6e715:1795913892",
   "532b87a8e9cc:1795909204",
   "532b87a8e9cc:1795909695",
@@ -185,5 +184,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T03:08:17+00:00"
+ "updated": "2026-11-29T03:09:24+00:00"
 }
