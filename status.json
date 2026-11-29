@@ -4,7 +4,8 @@
   "dalaran",
   "hyjal",
   "loch",
-  "nijel"
+  "nijel",
+  "stonetalon"
  ],
  "prices": {
   "bootybay": "2g",
@@ -46,5 +47,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T20:06:23+00:00"
+ "updated": "2026-11-29T20:14:04+00:00"
 }
