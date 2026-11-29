@@ -1,10 +1,11 @@
 {
- "service": "standby",
+ "service": "online",
  "open": [
   "brm",
   "everlook",
   "hyjal",
-  "lightshope"
+  "lightshope",
+  "stormwind"
  ],
  "prices": {
   "bootybay": "2g",
@@ -181,5 +182,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T04:14:58+00:00"
+ "updated": "2026-11-29T04:16:02+00:00"
 }
