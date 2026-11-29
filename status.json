@@ -6,10 +6,10 @@
   "dalaran",
   "diremaul",
   "everlook",
+  "gadgetzan",
   "hyjal",
   "lightshope",
   "nijel",
-  "stormwind",
   "theramore"
  ],
  "prices": {
@@ -38,6 +38,7 @@
  "desk": "Voidtaxi Booking",
  "done": [
   "01dcdda93d8f:1795990732",
+  "01dcdda93d8f:1795993081",
   "022099647c0a:1795992923",
   "056a8c1e0f46:1795990887",
   "056a8c1e0f46:1795991704",
@@ -71,5 +72,5 @@
   "ee6c6e77a39a:1795991408",
   "f17f6ce395db:1795990879"
  ],
- "updated": "2026-11-29T22:57:27+00:00"
+ "updated": "2026-11-29T22:58:37+00:00"
 }
