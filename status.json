@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "sbarrens"
+ ],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -26,5 +28,5 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [],
- "updated": "2026-11-29T13:37:37+00:00"
+ "updated": "2026-11-29T16:17:06+00:00"
 }
