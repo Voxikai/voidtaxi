@@ -1,8 +1,9 @@
 {
- "service": "online",
+ "service": "standby",
  "open": [
   "brm",
   "dalaran",
+  "darnassus",
   "diremaul",
   "everlook",
   "gadgetzan",
@@ -186,5 +187,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T04:39:06+00:00"
+ "updated": "2026-11-29T04:42:20+00:00"
 }
