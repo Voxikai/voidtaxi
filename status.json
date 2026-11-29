@@ -1,8 +1,7 @@
 {
  "service": "offline",
  "open": [
-  "diremaul",
-  "theramore"
+  "diremaul"
  ],
  "prices": {
   "bootybay": "2g",
@@ -42,5 +41,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T21:43:22+00:00"
+ "updated": "2026-11-29T21:44:29+00:00"
 }
