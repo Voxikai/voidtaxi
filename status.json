@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "thoradin"
- ],
+ "open": [],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -43,5 +41,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T17:02:39+00:00"
+ "updated": "2026-11-29T17:05:38+00:00"
 }
