@@ -2,7 +2,6 @@
  "service": "offline",
  "open": [
   "dalaran",
-  "lightshope",
   "stormwind"
  ],
  "prices": {
@@ -181,5 +180,5 @@
   "f98428edf8aa:1795920151",
   "ffbabecf6b6d:1795927577"
  ],
- "updated": "2026-11-29T07:50:04+00:00"
+ "updated": "2026-11-29T07:51:10+00:00"
 }
