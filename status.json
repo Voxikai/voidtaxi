@@ -1,6 +1,11 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "hyjal",
+  "sbarrens",
+  "stonetalon",
+  "theramore"
+ ],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -41,5 +46,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T20:50:11+00:00"
+ "updated": "2026-11-29T21:02:22+00:00"
 }
