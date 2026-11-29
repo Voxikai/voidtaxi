@@ -1,10 +1,11 @@
 {
- "service": "standby",
+ "service": "online",
  "open": [
   "dalaran",
   "everlook",
   "gadgetzan",
-  "sbarrens"
+  "sbarrens",
+  "theramore"
  ],
  "prices": {
   "bootybay": "2g",
@@ -181,5 +182,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T03:39:04+00:00"
+ "updated": "2026-11-29T03:40:41+00:00"
 }
