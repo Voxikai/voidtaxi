@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "brm",
-  "everlook",
   "hyjal",
   "lightshope",
   "nijel",
@@ -183,5 +182,5 @@
   "ff632b4c82d9:1795916300",
   "ffc73cfc54db:1795916803"
  ],
- "updated": "2026-11-29T04:19:16+00:00"
+ "updated": "2026-11-29T04:20:20+00:00"
 }
