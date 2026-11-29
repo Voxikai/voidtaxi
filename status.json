@@ -1,6 +1,10 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "diremaul",
+  "everlook",
+  "lightshope"
+ ],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -39,5 +43,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T21:46:24+00:00"
+ "updated": "2026-11-29T21:54:35+00:00"
 }
