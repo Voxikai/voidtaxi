@@ -1,7 +1,8 @@
 {
  "service": "offline",
  "open": [
-  "sbarrens"
+  "sbarrens",
+  "stonetalon"
  ],
  "prices": {
   "bootybay": "2g",
@@ -28,8 +29,12 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
+  "0af0a226bbe9:1795969384",
+  "3816bc3bca9c:1795969385",
+  "3b94e82c3174:1795969383",
   "9928cb72aef5:1795965452",
-  "d637257f6308:1795965244"
+  "d637257f6308:1795965244",
+  "f509fcc8f7ee:1795969387"
  ],
- "updated": "2026-11-29T16:20:07+00:00"
+ "updated": "2026-11-29T16:23:37+00:00"
 }
