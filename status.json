@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "dalaran"
- ],
+ "open": [],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -43,5 +41,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T17:11:35+00:00"
+ "updated": "2026-11-29T17:44:45+00:00"
 }
