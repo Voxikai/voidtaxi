@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "loch"
- ],
+ "open": [],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -43,5 +41,5 @@
   "f509fcc8f7ee:1795969938",
   "f509fcc8f7ee:1795970124"
  ],
- "updated": "2026-11-29T19:48:57+00:00"
+ "updated": "2026-11-29T19:50:21+00:00"
 }
