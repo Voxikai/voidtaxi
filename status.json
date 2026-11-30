@@ -9,7 +9,8 @@
   "ironforge",
   "lightshope",
   "nijel",
-  "stormwind"
+  "stormwind",
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -41,6 +42,7 @@
  "done": [
   "0ba2eed05400:1796081637",
   "0bd0704db808:1796080694",
+  "0d0e4cf02f31:1796081708",
   "1d8329f7ca5a:1796080707",
   "20cdc09d5671:1796080837",
   "26f88746e09f:1796081056",
@@ -174,5 +176,5 @@
    ]
   }
  },
- "updated": "2026-11-30T23:34:16+00:00"
+ "updated": "2026-11-30T23:35:31+00:00"
 }
