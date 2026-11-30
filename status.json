@@ -1,6 +1,8 @@
 {
- "service": "offline",
- "open": [],
+ "service": "standby",
+ "open": [
+  "everlook"
+ ],
  "prices": {
   "bootybay": "2g",
   "brm": "3g",
@@ -28,5 +30,5 @@
  "done": [
   "022099647c0a:1796053428"
  ],
- "updated": "2026-11-30T15:43:55+00:00"
+ "updated": "2026-11-30T15:45:04+00:00"
 }
