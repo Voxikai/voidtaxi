@@ -139,6 +139,9 @@ kbd { font: 500 .85em var(--mono); background: #0d0915; border: 1px solid var(--
 .notice { margin: 14px auto 0; max-width: 760px; display: flex; gap: 10px; align-items: flex-start; background: #2a2010; border: 1px solid #b8862f; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.45; color: var(--ink); }
 .notice b { color: #f2c45a; }
 .notice .ico { flex: none; color: #f2c45a; font-weight: 700; }
+.news { margin: 10px auto 0; max-width: 760px; display: flex; gap: 10px; align-items: flex-start; background: #1f1530; border: 1px solid #7b5cc4; border-radius: 10px; padding: 10px 14px; font-size: .9rem; line-height: 1.45; color: var(--ink); }
+.news b { color: #c9a8ff; }
+.news .ico { flex: none; color: #c9a8ff; font-weight: 700; }
 .auth { display: grid; gap: 6px; }
 .auth .lead { margin: 0; font-size: .8rem; color: var(--muted); }
 .auth .sso { width: 100%; margin: 0; display: flex; align-items: center; justify-content: center; gap: 8px; font: 700 .9rem var(--body); border: 0; border-radius: 8px; padding: 9px 12px; cursor: pointer; color: #fff; }
@@ -251,13 +254,15 @@ footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 30
 <div class="wrap">
   <div class="svc wait" id="svc" role="status" aria-live="polite"><span class="orb"></span><div><div class="lbl" id="svcLbl"></div><div class="quip" id="svcQuip"></div></div></div>
   <div class="notice" role="note"><span class="ico" aria-hidden="true">!</span><span><b>Battle.net sign-in now required.</b> Because of trolls and malicious bookings, booking on voidtaxi.com needs a quick Battle.net sign-in, so you can only book for your own characters. Whispering us in game and the Voidtaxi addon work as before.</span></div>
+  <div class="news" role="note"><span class="ico" aria-hidden="true">★</span><span><b>Now summoning on Horde.</b> Welcome Bin, our newest summoner, on NA · Horde · PvE (Normal). Horde riders: get the Voidtaxi addon and book in game.</span></div>
+  <div class="news" role="note"><span class="ico" aria-hidden="true">★</span><span><b>First to Revered.</b> Congratulations to Swift Pullgodx, the first Voidtaxi rider to reach Revered!</span></div>
   <header class="hero">
     <div class="mark">
       <svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7dff8a"/><stop offset=".45" stop-color="#9d6bff"/><stop offset="1" stop-color="#120d1c"/></radialGradient></defs><circle cx="32" cy="32" r="29" fill="url(#g)"/><circle cx="32" cy="32" r="29" fill="none" stroke="#c9a8ff" stroke-width="2" stroke-dasharray="4 5"/><path d="M18 38h28l-4-10H22z" fill="#120d1c"/><circle cx="24" cy="40" r="3.5" fill="#120d1c"/><circle cx="40" cy="40" r="3.5" fill="#120d1c"/></svg>
       <h1>VOIDTAXI</h1>
     </div>
     <p class="tag">Warlock summons across Azeroth. Pick a stop, paste one line in chat, step through the portal.</p>
-    <div class="chips"><span class="chip">WoW Forever</span><span class="chip">NA · Alliance · PvE</span></div>
+    <div class="chips"><span class="chip">WoW Forever</span><span class="chip">NA · Alliance · PvE</span><span class="chip">NA · Horde · PvE</span></div>
     <a class="addonbtn" href="https://www.curseforge.com/wow/addons/voidtaxi" target="_blank" rel="noopener">Get the in-game addon <span>on CurseForge</span></a>
     <a class="discordbtn" href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Join the Void Taxi Discord</a>
     <p class="discordsub">Got a warlock and two friends (or two alts)? <b>We want you.</b> Learn to run a summoning team in <b style="white-space:nowrap">#join-the-crew</b>.</p>
