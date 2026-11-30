@@ -3,6 +3,7 @@
  "open": [
   "darnassus",
   "everlook",
+  "gadgetzan",
   "hyjal",
   "stormwind"
  ],
@@ -35,7 +36,8 @@
  "desk": "Voidtaxi Booking",
  "done": [
   "357d1795f626:1796078999",
-  "bc3fbe22134b:1796080376"
+  "bc3fbe22134b:1796080376",
+  "f490d9056759:1796080468"
  ],
  "stops": {
   "made": {
@@ -153,5 +155,5 @@
    ]
   }
  },
- "updated": "2026-11-30T23:13:17+00:00"
+ "updated": "2026-11-30T23:14:45+00:00"
 }
