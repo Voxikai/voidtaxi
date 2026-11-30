@@ -3,8 +3,7 @@
  "open": [
   "everlook",
   "hyjal",
-  "lightshope",
-  "stormwind"
+  "lightshope"
  ],
  "prices": {
   "bootybay": "2g",
@@ -182,5 +181,5 @@
   "fe5d7c0269bf:1796001325",
   "ffbabecf6b6d:1795994088"
  ],
- "updated": "2026-11-30T02:18:11+00:00"
+ "updated": "2026-11-30T02:36:04+00:00"
 }
