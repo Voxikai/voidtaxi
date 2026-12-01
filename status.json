@@ -3,8 +3,7 @@
  "open": [
   "blackmawportal",
   "brm",
-  "gadgetzan",
-  "ironforge"
+  "gadgetzan"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -152,5 +151,5 @@
    ]
   }
  },
- "updated": "2026-12-01T21:20:46+00:00"
+ "updated": "2026-12-01T21:29:39+00:00"
 }
