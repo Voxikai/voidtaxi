@@ -10,8 +10,7 @@
   "hyjal",
   "moonglade",
   "nijel",
-  "sbarrens",
-  "stormwind"
+  "sbarrens"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -201,5 +200,5 @@
    ]
   }
  },
- "updated": "2026-12-01T00:05:07+00:00"
+ "updated": "2026-12-01T00:07:09+00:00"
 }
