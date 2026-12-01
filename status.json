@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "ironforge"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -147,5 +149,5 @@
    ]
   }
  },
- "updated": "2026-12-01T18:23:25+00:00"
+ "updated": "2026-12-01T18:28:44+00:00"
 }
