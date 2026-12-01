@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "blastedlands",
   "bootybay",
   "brm",
   "darnassus",
@@ -11,6 +10,7 @@
   "ironforge",
   "lightshope",
   "nijel",
+  "sbarrens",
   "stormwind",
   "thoradin"
  ],
@@ -309,5 +309,5 @@
    ]
   }
  },
- "updated": "2026-12-01T05:13:08+00:00"
+ "updated": "2026-12-01T05:14:21+00:00"
 }
