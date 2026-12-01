@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "brm",
-  "darnassus",
   "everlook",
   "gadgetzan",
   "hyjal",
@@ -236,5 +235,5 @@
    ]
   }
  },
- "updated": "2026-12-01T00:30:09+00:00"
+ "updated": "2026-12-01T00:31:35+00:00"
 }
