@@ -1,12 +1,12 @@
 {
  "service": "online",
  "open": [
-  "blackmawportal",
   "blastedlands",
   "bootybay",
   "brm",
   "dalaran",
   "darnassus",
+  "diremaul",
   "gadgetzan",
   "hyjal",
   "ironforge",
@@ -41,7 +41,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "89d385ca90ab:1796088083",
   "89d385ca90ab:1796088256",
   "89d385ca90ab:1796088575",
   "89d385ca90ab:1796095173",
@@ -72,6 +71,7 @@
   "9d6540136bb3:1796089214",
   "9d6540136bb3:1796093624",
   "a0b48d9bb2b1:1796101085",
+  "a0b48d9bb2b1:1796101521",
   "a2c942bf5076:1796093483",
   "a3d120d72257:1796092261",
   "a587e7351d73:1796092341",
@@ -308,5 +308,5 @@
    ]
   }
  },
- "updated": "2026-12-01T05:05:12+00:00"
+ "updated": "2026-12-01T05:06:26+00:00"
 }
