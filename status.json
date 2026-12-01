@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "brm",
   "ironforge"
  ],
  "prices": {
@@ -150,5 +149,5 @@
    ]
   }
  },
- "updated": "2026-12-01T20:26:12+00:00"
+ "updated": "2026-12-01T20:53:36+00:00"
 }
