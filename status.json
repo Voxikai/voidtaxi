@@ -1,8 +1,7 @@
 {
  "service": "offline",
  "open": [
-  "blackmawportal",
-  "brm"
+  "blackmawportal"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -150,5 +149,5 @@
    ]
   }
  },
- "updated": "2026-12-01T21:41:59+00:00"
+ "updated": "2026-12-01T21:43:11+00:00"
 }
