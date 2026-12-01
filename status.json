@@ -1,8 +1,7 @@
 {
  "service": "standby",
  "open": [
-  "bootybay",
-  "theramore"
+  "bootybay"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -152,5 +151,5 @@
    ]
   }
  },
- "updated": "2026-12-01T22:48:54+00:00"
+ "updated": "2026-12-01T23:11:46+00:00"
 }
