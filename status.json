@@ -1,7 +1,6 @@
 {
  "service": "standby",
  "open": [
-  "blastedlands",
   "bootybay",
   "everlook",
   "gadgetzan",
@@ -305,5 +304,5 @@
    ]
   }
  },
- "updated": "2026-12-01T03:42:26+00:00"
+ "updated": "2026-12-01T03:44:11+00:00"
 }
