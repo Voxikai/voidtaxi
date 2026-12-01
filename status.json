@@ -1,7 +1,6 @@
 {
  "service": "standby",
  "open": [
-  "bootybay",
   "everlook",
   "gadgetzan",
   "ironforge",
@@ -303,5 +302,5 @@
    ]
   }
  },
- "updated": "2026-12-01T03:47:42+00:00"
+ "updated": "2026-12-01T03:48:52+00:00"
 }
