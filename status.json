@@ -1,8 +1,7 @@
 {
  "service": "offline",
  "open": [
-  "bootybay",
-  "thoradin"
+  "bootybay"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -150,5 +149,5 @@
    ]
   }
  },
- "updated": "2026-12-01T17:24:47+00:00"
+ "updated": "2026-12-01T17:25:59+00:00"
 }
