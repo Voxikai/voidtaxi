@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "blackmawportal",
   "blastedlands",
   "bootybay",
   "brm",
@@ -308,5 +307,5 @@
    ]
   }
  },
- "updated": "2026-12-01T02:43:26+00:00"
+ "updated": "2026-12-01T02:44:37+00:00"
 }
