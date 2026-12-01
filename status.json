@@ -4,6 +4,7 @@
   "blackmawportal",
   "blastedlands",
   "dalaran",
+  "darnassus",
   "hyjal",
   "ironforge",
   "silithus",
@@ -272,15 +273,15 @@
     -8824.2,
     643.1
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -304,5 +305,5 @@
    ]
   }
  },
- "updated": "2026-12-01T04:53:38+00:00"
+ "updated": "2026-12-01T04:54:51+00:00"
 }
