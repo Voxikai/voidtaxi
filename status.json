@@ -2,8 +2,7 @@
  "service": "offline",
  "open": [
   "blackmawportal",
-  "gadgetzan",
-  "stormwind"
+  "gadgetzan"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -300,5 +299,5 @@
    ]
   }
  },
- "updated": "2026-12-01T07:59:57+00:00"
+ "updated": "2026-12-01T08:01:09+00:00"
 }
