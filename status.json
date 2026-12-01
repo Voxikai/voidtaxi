@@ -7,7 +7,8 @@
   "gadgetzan",
   "ironforge",
   "lightshope",
-  "stonetalon"
+  "stonetalon",
+  "thoradin"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -37,7 +38,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "022099647c0a:1796088511",
   "056a8c1e0f46:1796088702",
   "05d1ed01f6ba:1796087012",
   "05d1ed01f6ba:1796087094",
@@ -150,6 +150,7 @@
   "c54bc222e9aa:1796087657",
   "c54bc222e9aa:1796087785",
   "c54bc222e9aa:1796090620",
+  "c54bc222e9aa:1796090788",
   "c86738cdf620:1796083259",
   "c9b07df89b17:1796087115",
   "ca21a83dea9a:1796081917",
@@ -304,5 +305,5 @@
    ]
   }
  },
- "updated": "2026-12-01T02:05:28+00:00"
+ "updated": "2026-12-01T02:06:58+00:00"
 }
