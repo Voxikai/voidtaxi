@@ -1,6 +1,7 @@
 {
  "service": "offline",
  "open": [
+  "blackmawportal",
   "brm",
   "gadgetzan",
   "ironforge"
@@ -151,5 +152,5 @@
    ]
   }
  },
- "updated": "2026-12-01T21:13:08+00:00"
+ "updated": "2026-12-01T21:20:46+00:00"
 }
