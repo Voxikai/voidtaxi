@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "bootybay"
- ],
+ "open": [],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -149,5 +147,5 @@
    ]
   }
  },
- "updated": "2026-12-01T17:25:59+00:00"
+ "updated": "2026-12-01T17:50:19+00:00"
 }
