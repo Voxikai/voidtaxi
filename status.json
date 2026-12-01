@@ -13,7 +13,8 @@
   "moonglade",
   "nijel",
   "sbarrens",
-  "silithus"
+  "silithus",
+  "stonetalon"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -230,15 +231,15 @@
     -8824.2,
     643.1
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -262,5 +263,5 @@
    ]
   }
  },
- "updated": "2026-12-01T01:12:51+00:00"
+ "updated": "2026-12-01T01:14:01+00:00"
 }
