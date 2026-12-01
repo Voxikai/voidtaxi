@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "bootybay",
   "brm",
   "ironforge"
  ],
@@ -151,5 +150,5 @@
    ]
   }
  },
- "updated": "2026-12-01T20:24:22+00:00"
+ "updated": "2026-12-01T20:26:12+00:00"
 }
