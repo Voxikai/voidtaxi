@@ -2,10 +2,10 @@
  "service": "online",
  "open": [
   "dalaran",
+  "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
-  "lightshope",
   "nijel",
   "silithus",
   "theramore"
@@ -235,5 +235,5 @@
    ]
   }
  },
- "updated": "2026-12-01T00:42:42+00:00"
+ "updated": "2026-12-01T00:43:55+00:00"
 }
