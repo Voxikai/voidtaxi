@@ -2,7 +2,6 @@
  "service": "offline",
  "open": [
   "blackmawportal",
-  "dalaran",
   "gadgetzan",
   "stormwind"
  ],
@@ -301,5 +300,5 @@
    ]
   }
  },
- "updated": "2026-12-01T07:58:44+00:00"
+ "updated": "2026-12-01T07:59:57+00:00"
 }
