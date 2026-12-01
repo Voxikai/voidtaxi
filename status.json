@@ -3,9 +3,9 @@
  "open": [
   "blackmawportal",
   "everlook",
+  "gadgetzan",
   "lightshope",
-  "stormwind",
-  "theramore"
+  "stormwind"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -35,7 +35,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "4cf988958830:1796081439",
   "4cf988958830:1796092446",
   "4dcdb16b7bde:1796082065",
   "4e18ca204a72:1796085977",
@@ -132,6 +131,7 @@
   "c07bd108f194:1796086443",
   "c07bd108f194:1796093626",
   "c07bd108f194:1796094491",
+  "c07bd108f194:1796097916",
   "c3cefa03495c:1796081314",
   "c4e6bec14f09:1796084519",
   "c54bc222e9aa:1796087449",
@@ -302,5 +302,5 @@
    ]
   }
  },
- "updated": "2026-12-01T04:04:14+00:00"
+ "updated": "2026-12-01T04:05:29+00:00"
 }
