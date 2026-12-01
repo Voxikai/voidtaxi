@@ -3,7 +3,6 @@
  "open": [
   "blackmawportal",
   "dalaran",
-  "diremaul",
   "gadgetzan",
   "hyjal",
   "stormwind"
@@ -303,5 +302,5 @@
    ]
   }
  },
- "updated": "2026-12-01T07:56:19+00:00"
+ "updated": "2026-12-01T07:57:31+00:00"
 }
