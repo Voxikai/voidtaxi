@@ -1,8 +1,7 @@
 {
  "service": "offline",
  "open": [
-  "ironforge",
-  "thoradin"
+  "ironforge"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -150,5 +149,5 @@
    ]
   }
  },
- "updated": "2026-12-01T19:04:27+00:00"
+ "updated": "2026-12-01T19:05:58+00:00"
 }
