@@ -1,7 +1,8 @@
 {
  "service": "offline",
  "open": [
-  "dalaran"
+  "dalaran",
+  "hyjal"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -30,7 +31,9 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [],
+ "done": [
+  "60a517c90838:1796143697"
+ ],
  "stops": {
   "made": {
    "ironforge": "Ironforge",
@@ -147,5 +150,5 @@
    ]
   }
  },
- "updated": "2026-12-01T16:42:42+00:00"
+ "updated": "2026-12-01T16:55:29+00:00"
 }
