@@ -1,5 +1,5 @@
 {
- "service": "offline",
+ "service": "standby",
  "open": [
   "theramore"
  ],
@@ -150,5 +150,5 @@
    ]
   }
  },
- "updated": "2026-12-01T22:41:39+00:00"
+ "updated": "2026-12-01T22:42:55+00:00"
 }
