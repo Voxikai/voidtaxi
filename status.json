@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "brm",
   "dalaran",
   "darnassus",
   "gadgetzan",
@@ -305,5 +304,5 @@
    ]
   }
  },
- "updated": "2026-12-01T02:06:58+00:00"
+ "updated": "2026-12-01T02:08:10+00:00"
 }
