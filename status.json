@@ -6,10 +6,9 @@
   "brm",
   "diremaul",
   "everlook",
-  "hyjal",
   "ironforge",
   "lightshope",
-  "silithus",
+  "stormwind",
   "theramore"
  ],
  "prices": {
@@ -307,5 +306,5 @@
    ]
   }
  },
- "updated": "2026-12-01T02:44:37+00:00"
+ "updated": "2026-12-01T02:45:50+00:00"
 }
