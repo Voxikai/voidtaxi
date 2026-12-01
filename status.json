@@ -9,7 +9,8 @@
   "ironforge",
   "lightshope",
   "sbarrens",
-  "silithus"
+  "silithus",
+  "stormwind"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -306,5 +307,5 @@
    ]
   }
  },
- "updated": "2026-12-01T04:36:39+00:00"
+ "updated": "2026-12-01T04:38:11+00:00"
 }
