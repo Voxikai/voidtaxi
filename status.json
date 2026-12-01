@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "theramore"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -29,7 +31,8 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "60a517c90838:1796143697"
+  "60a517c90838:1796143697",
+  "c3cefa03495c:1796164485"
  ],
  "stops": {
   "made": {
@@ -147,5 +150,5 @@
    ]
   }
  },
- "updated": "2026-12-01T22:22:56+00:00"
+ "updated": "2026-12-01T22:41:39+00:00"
 }
