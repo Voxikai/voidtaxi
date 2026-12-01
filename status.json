@@ -4,7 +4,6 @@
   "blastedlands",
   "bootybay",
   "brm",
-  "dalaran",
   "darnassus",
   "diremaul",
   "gadgetzan",
@@ -12,7 +11,8 @@
   "ironforge",
   "lightshope",
   "nijel",
-  "stormwind"
+  "stormwind",
+  "thoradin"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -309,5 +309,5 @@
    ]
   }
  },
- "updated": "2026-12-01T05:10:06+00:00"
+ "updated": "2026-12-01T05:11:21+00:00"
 }
