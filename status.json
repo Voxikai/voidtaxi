@@ -3,7 +3,8 @@
  "open": [
   "blastedlands",
   "dalaran",
-  "everlook"
+  "everlook",
+  "lightshope"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -40,7 +41,8 @@
   "a2c942bf5076:1796167603",
   "b127dbea4adc:1796167451",
   "c3cefa03495c:1796164485",
-  "e394863661f0:1796167110"
+  "e394863661f0:1796167110",
+  "ed04ff0173e9:1796167709"
  ],
  "stops": {
   "made": {
@@ -158,5 +160,5 @@
    ]
   }
  },
- "updated": "2026-12-01T23:27:23+00:00"
+ "updated": "2026-12-01T23:28:38+00:00"
 }
