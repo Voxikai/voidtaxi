@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "standby",
  "open": [
   "blastedlands",
   "bootybay",
@@ -8,7 +8,6 @@
   "hyjal",
   "ironforge",
   "moonglade",
-  "nijel",
   "silithus",
   "stormwind",
   "theramore"
@@ -308,5 +307,5 @@
    ]
   }
  },
- "updated": "2026-12-01T03:32:34+00:00"
+ "updated": "2026-12-01T03:33:47+00:00"
 }
