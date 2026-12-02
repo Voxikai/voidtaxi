@@ -4,11 +4,13 @@
   "blackmawportal",
   "blastedlands",
   "bootybay",
+  "dalaran",
   "darnassus",
   "everlook",
   "ironforge",
   "lightshope",
-  "nijel"
+  "nijel",
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -59,6 +61,7 @@
   "63c4026b8a91:1796170685",
   "661a8bdb4cc4:1796169158",
   "6cd52f048485:1796168286",
+  "735f872f054c:1796171157",
   "794ac4b1cb44:1796170605",
   "8883cf16a504:1796167830",
   "8b8bf761e425:1796168188",
@@ -195,5 +198,5 @@
    ]
   }
  },
- "updated": "2026-12-02T00:24:47+00:00"
+ "updated": "2026-12-02T00:26:05+00:00"
 }
