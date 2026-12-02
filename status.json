@@ -3,7 +3,8 @@
  "open": [
   "darnassus",
   "everlook",
-  "ironforge"
+  "ironforge",
+  "moonglade"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -152,5 +153,5 @@
    ]
   }
  },
- "updated": "2026-12-02T18:25:19+00:00"
+ "updated": "2026-12-02T18:27:30+00:00"
 }
