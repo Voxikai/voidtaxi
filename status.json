@@ -1,7 +1,6 @@
 {
  "service": "standby",
  "open": [
-  "brm",
   "gadgetzan",
   "nijel",
   "stormwind"
@@ -301,5 +300,5 @@
    ]
   }
  },
- "updated": "2026-12-02T04:18:08+00:00"
+ "updated": "2026-12-02T04:19:22+00:00"
 }
