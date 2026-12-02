@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "thoradin"
- ],
+ "open": [],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -147,5 +145,5 @@
    ]
   }
  },
- "updated": "2026-12-02T15:37:29+00:00"
+ "updated": "2026-12-02T16:06:26+00:00"
 }
