@@ -6,7 +6,8 @@
   "everlook",
   "hyjal",
   "nijel",
-  "stormwind"
+  "stormwind",
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -303,5 +304,5 @@
    ]
   }
  },
- "updated": "2026-12-02T04:40:16+00:00"
+ "updated": "2026-12-02T04:52:13+00:00"
 }
