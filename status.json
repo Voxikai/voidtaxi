@@ -2,7 +2,6 @@
  "service": "offline",
  "open": [
   "everlook",
-  "ironforge",
   "moonglade"
  ],
  "prices": {
@@ -152,5 +151,5 @@
    ]
   }
  },
- "updated": "2026-12-02T18:53:37+00:00"
+ "updated": "2026-12-02T18:54:53+00:00"
 }
