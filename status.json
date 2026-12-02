@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "moonglade"
- ],
+ "open": [],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -150,5 +148,5 @@
    ]
   }
  },
- "updated": "2026-12-02T18:56:43+00:00"
+ "updated": "2026-12-02T18:57:58+00:00"
 }
