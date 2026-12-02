@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "darnassus",
   "everlook",
   "ironforge",
   "moonglade"
@@ -153,5 +152,5 @@
    ]
   }
  },
- "updated": "2026-12-02T18:27:30+00:00"
+ "updated": "2026-12-02T18:53:37+00:00"
 }
