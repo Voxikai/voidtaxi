@@ -1,7 +1,8 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
   "darnassus",
+  "everlook",
   "ironforge",
   "moonglade"
  ],
@@ -33,6 +34,7 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
+  "129d68bfa0f1:1796238878",
   "67feaa29a7d0:1796233232",
   "a6318bdb9773:1796232176"
  ],
@@ -152,5 +154,5 @@
    ]
   }
  },
- "updated": "2026-12-02T19:13:45+00:00"
+ "updated": "2026-12-02T19:16:32+00:00"
 }
