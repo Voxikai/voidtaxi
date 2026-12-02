@@ -5,8 +5,7 @@
   "dalaran",
   "lightshope",
   "moonglade",
-  "nijel",
-  "stormwind"
+  "nijel"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -180,5 +179,5 @@
    ]
   }
  },
- "updated": "2026-12-02T00:07:54+00:00"
+ "updated": "2026-12-02T00:10:00+00:00"
 }
