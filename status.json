@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "standby",
  "open": [
   "blackmawportal",
   "blastedlands",
@@ -7,7 +7,6 @@
   "brm",
   "everlook",
   "hyjal",
-  "lightshope",
   "nijel",
   "stormwind"
  ],
@@ -39,7 +38,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "0eb42455e45e:1796173224",
   "106ce99374ae:1796173485",
   "125880c47954:1796179412",
   "1c791f16d39e:1796178333",
@@ -146,6 +144,7 @@
   "af8b0f3ea232:1796181422",
   "b127dbea4adc:1796167451",
   "b127dbea4adc:1796178255",
+  "b3cba97b37af:1796183387",
   "bb60ec248e7c:1796168995",
   "bbdafc7a6c19:1796182420",
   "bd8610b9ecba:1796180584",
@@ -306,5 +305,5 @@
    ]
   }
  },
- "updated": "2026-12-02T03:50:17+00:00"
+ "updated": "2026-12-02T03:51:34+00:00"
 }
