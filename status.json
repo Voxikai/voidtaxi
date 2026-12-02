@@ -2,7 +2,6 @@
  "service": "standby",
  "open": [
   "blastedlands",
-  "bootybay",
   "everlook",
   "hyjal",
   "nijel",
@@ -304,5 +303,5 @@
    ]
   }
  },
- "updated": "2026-12-02T04:52:13+00:00"
+ "updated": "2026-12-02T04:53:27+00:00"
 }
