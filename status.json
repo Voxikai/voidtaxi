@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "blackmawportal",
-  "blastedlands",
   "brm",
   "dalaran",
   "darnassus",
@@ -309,5 +308,5 @@
    ]
   }
  },
- "updated": "2026-12-02T03:21:56+00:00"
+ "updated": "2026-12-02T03:24:59+00:00"
 }
