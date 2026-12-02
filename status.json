@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "bootybay",
-  "brm",
   "dalaran",
   "darnassus",
   "diremaul",
@@ -186,5 +185,5 @@
    ]
   }
  },
- "updated": "2026-12-01T23:57:01+00:00"
+ "updated": "2026-12-02T00:01:11+00:00"
 }
