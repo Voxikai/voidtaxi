@@ -1,8 +1,9 @@
 {
- "service": "standby",
+ "service": "online",
  "open": [
   "blackmawportal",
   "blastedlands",
+  "bootybay",
   "darnassus",
   "everlook",
   "gadgetzan",
@@ -274,15 +275,15 @@
     -8824.2,
     643.1
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -306,5 +307,5 @@
    ]
   }
  },
- "updated": "2026-12-02T03:46:29+00:00"
+ "updated": "2026-12-02T03:47:45+00:00"
 }
