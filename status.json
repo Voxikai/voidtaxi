@@ -28,9 +28,7 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [
-  "b87d26e5ec2a:1796191399"
- ],
+ "done": [],
  "stops": {
   "made": {
    "ironforge": "Ironforge",
@@ -147,5 +145,5 @@
    ]
   }
  },
- "updated": "2026-12-02T11:35:01+00:00"
+ "updated": "2026-12-02T12:03:20+00:00"
 }
