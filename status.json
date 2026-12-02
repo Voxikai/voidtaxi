@@ -6,11 +6,11 @@
   "dalaran",
   "darnassus",
   "diremaul",
-  "everlook",
   "gadgetzan",
   "hyjal",
   "ironforge",
   "moonglade",
+  "silithus",
   "stormwind"
  ],
  "prices": {
@@ -45,6 +45,7 @@
   "022099647c0a:1796170809",
   "022099647c0a:1796172899",
   "029f52848be7:1796172357",
+  "0ba2eed05400:1796177134",
   "0bd0704db808:1796171080",
   "0c5a65de0b3e:1796170831",
   "0c5a65de0b3e:1796171361",
@@ -265,5 +266,5 @@
    ]
   }
  },
- "updated": "2026-12-02T02:05:18+00:00"
+ "updated": "2026-12-02T02:06:35+00:00"
 }
