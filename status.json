@@ -1,7 +1,6 @@
 {
  "service": "standby",
  "open": [
-  "bootybay",
   "brm",
   "gadgetzan",
   "nijel",
@@ -302,5 +301,5 @@
    ]
   }
  },
- "updated": "2026-12-02T04:09:17+00:00"
+ "updated": "2026-12-02T04:16:48+00:00"
 }
