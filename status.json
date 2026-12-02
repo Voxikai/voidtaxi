@@ -2,7 +2,6 @@
  "service": "offline",
  "open": [
   "dalaran",
-  "darnassus",
   "ironforge"
  ],
  "prices": {
@@ -149,5 +148,5 @@
    ]
   }
  },
- "updated": "2026-12-02T16:35:51+00:00"
+ "updated": "2026-12-02T16:44:50+00:00"
 }
