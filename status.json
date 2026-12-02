@@ -8,8 +8,7 @@
   "gadgetzan",
   "hyjal",
   "lightshope",
-  "stormwind",
-  "thoradin"
+  "stormwind"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -306,5 +305,5 @@
    ]
   }
  },
- "updated": "2026-12-02T03:44:00+00:00"
+ "updated": "2026-12-02T03:45:13+00:00"
 }
