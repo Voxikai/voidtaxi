@@ -3,7 +3,8 @@
  "open": [
   "dalaran",
   "darnassus",
-  "gadgetzan"
+  "gadgetzan",
+  "ironforge"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -149,5 +150,5 @@
    ]
   }
  },
- "updated": "2026-12-02T16:24:26+00:00"
+ "updated": "2026-12-02T16:31:45+00:00"
 }
