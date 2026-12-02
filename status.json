@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "standby",
  "open": [
   "blastedlands",
   "bootybay",
@@ -303,5 +303,5 @@
    ]
   }
  },
- "updated": "2026-12-02T04:28:42+00:00"
+ "updated": "2026-12-02T04:29:58+00:00"
 }
