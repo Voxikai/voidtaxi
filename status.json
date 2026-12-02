@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "gadgetzan"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -145,5 +147,5 @@
    ]
   }
  },
- "updated": "2026-12-02T16:06:26+00:00"
+ "updated": "2026-12-02T16:07:43+00:00"
 }
