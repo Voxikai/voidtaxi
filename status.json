@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "everlook"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -28,7 +30,10 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [],
+ "done": [
+  "67feaa29a7d0:1796233232",
+  "a6318bdb9773:1796232176"
+ ],
  "stops": {
   "made": {
    "ironforge": "Ironforge",
@@ -145,5 +150,5 @@
    ]
   }
  },
- "updated": "2026-12-02T17:03:49+00:00"
+ "updated": "2026-12-02T18:04:45+00:00"
 }
