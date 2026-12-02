@@ -1,7 +1,6 @@
 {
  "service": "standby",
  "open": [
-  "blackmawportal",
   "bootybay",
   "brm",
   "gadgetzan",
@@ -303,5 +302,5 @@
    ]
   }
  },
- "updated": "2026-12-02T04:01:08+00:00"
+ "updated": "2026-12-02T04:05:56+00:00"
 }
