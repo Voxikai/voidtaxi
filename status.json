@@ -5,8 +5,7 @@
   "dalaran",
   "darnassus",
   "ironforge",
-  "lightshope",
-  "nijel"
+  "lightshope"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -186,5 +185,5 @@
    ]
   }
  },
- "updated": "2026-12-02T00:17:14+00:00"
+ "updated": "2026-12-02T00:18:27+00:00"
 }
