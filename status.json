@@ -2,7 +2,6 @@
  "service": "standby",
  "open": [
   "blackmawportal",
-  "blastedlands",
   "bootybay",
   "brm",
   "everlook",
@@ -305,5 +304,5 @@
    ]
   }
  },
- "updated": "2026-12-02T03:51:34+00:00"
+ "updated": "2026-12-02T03:56:04+00:00"
 }
