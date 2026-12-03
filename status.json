@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "blackmawportal",
   "dalaran",
   "thoradin"
  ],
@@ -162,5 +161,5 @@
    ]
   }
  },
- "updated": "2026-12-03T21:28:00+00:00"
+ "updated": "2026-12-03T21:29:17+00:00"
 }
