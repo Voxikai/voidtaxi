@@ -6,7 +6,8 @@
   "diremaul",
   "gadgetzan",
   "lightshope",
-  "sbarrens"
+  "sbarrens",
+  "thoradin"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -165,5 +166,5 @@
    ]
   }
  },
- "updated": "2026-12-03T21:00:38+00:00"
+ "updated": "2026-12-03T21:02:18+00:00"
 }
