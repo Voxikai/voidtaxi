@@ -1,7 +1,8 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
-  "bootybay"
+  "bootybay",
+  "dalaran"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -30,7 +31,12 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [],
+ "done": [
+  "54df6d34f8a5:1796274617",
+  "64b5c83c3651:1796264053",
+  "8d04808935eb:1796259555",
+  "945b2695c1ec:1796259596"
+ ],
  "stops": {
   "made": {
    "ironforge": "Ironforge",
@@ -147,5 +153,5 @@
    ]
   }
  },
- "updated": "2026-12-03T05:09:28+00:00"
+ "updated": "2026-12-03T05:10:47+00:00"
 }
