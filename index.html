@@ -332,10 +332,10 @@ footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 30
     <details><summary>Real people, not bots</summary><p>Voidtaxi is 100% human: no bots. Every invite, summon and reply is done by hand. Right now just 2 people run their own summoner teams and also build the addon, this website and everything behind it, around jobs, kids and life. So please be patient with us when it's busy. We're doing our best, and we love constructive feedback and ideas: use the Surveys button in the addon, our <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Discord</a>, or whisper Voidtaxi Booking in game.</p></details>
     <details><summary>Nobody invited me</summary><p>If no warlock is parked at your stop, Booking whispers you back with the stops that are open. You can also whisper <code>vt</code> to Voidtaxi Booking any time for the current list.</p></details>
     <details><summary>Is there an addon?</summary><p>Yes, and it's the fastest way to ride. Install <a href="https://www.curseforge.com/wow/addons/voidtaxi" target="_blank" rel="noopener">Voidtaxi on CurseForge</a>, open your world map and click a stop pin to book in one click. Or click the Voidtaxi button (minimap or the floating one), pick a stop and press <b>Summon me</b>. Then accept the invite and the summon.</p></details>
-    <details><summary>Online, Standby, Offline</summary><p><b style="color:#5dff8c">Online</b>: peak hours. We're fully open to everyone, and it's the best time to ride. <b style="color:#f2c45a">Standby</b>: off-peak. We're around but not fully open: riders at <b>Honored</b> reputation and above can book in the Voidtaxi addon, and we'll summon you if a warlock is free. Not guaranteed. <b style="color:#ff8a9a">Offline</b>: nobody's on, check back at peak hours. The badge at the top of this page always shows which one we're in.</p></details>
+    <details><summary>Open, Honored+, Touching Grass</summary><p><b style="color:#5dff8c">Open</b>: peak hours. We're fully open to everyone, and it's the best time to ride. <b style="color:#f2c45a">Honored+</b>: off-peak. We're around but not fully open: riders at <b>Honored</b> reputation and above can book in the Voidtaxi addon, and we'll summon you if a warlock is free. Not guaranteed. <b style="color:#ff8a9a">Touching Grass</b>: nobody's on, check back at peak hours. The badge at the top of this page always shows which one we're in.</p></details>
     <details><summary>Sleeping Bag window</summary><p>Sleeping Bag stops (the full chain and its 4 stops) book in the <b>first 10 minutes of every hour</b> (:00 to :10) while we're online. Why: they're 4 open-world stops, and every rider takes over 90 seconds of camping to log out and in. One bag run can hold up 15 to 20 other riders waiting in the same minutes, so we run bags together in one window and keep the line moving the rest of the hour. On <b style="color:#f2c45a">Standby</b>, Honored and above can book them any time in the addon.</p></details>
     <details><summary>Ranks: frequent flyer status</summary><p>Your rank is your place on the Voidtaxi leaderboard: every summon this phase counts, and nothing expires until the next phase starts everyone fresh. <b>Dreadlord</b> top 1% of riders = 25% off, <b>Felguard</b> top 5% = 15% off, <b>Succubus</b> top 15% = 10% off, <b>Imp</b> top 35% = 5% off. The more riders Voidtaxi has, the more ranked spots there are. The prices in the addon already include it.</p></details>
-    <details><summary>Reputation: your membership</summary><p>Reputation is your long-term account with Voidtaxi. Every summon earns +500, Hated to Exalted, and it never expires. Each standing unlocks a perk you keep: <b>Friendly</b> priority in line when it's busy · <b>Honored</b> book during Standby (served if a warlock is free) · <b>Revered</b> 5% off every summon, added to your rank discount (a Revered Dreadlord saves 30%) · <b>Exalted</b> every 10th summon free. Rank rewards riding a lot now; reputation rewards riding with us over time.</p></details>
+    <details><summary>Reputation: your membership</summary><p>Reputation is your long-term account with Voidtaxi. Every summon earns +500, Hated to Exalted, and it never expires. Each standing unlocks a perk you keep: <b>Friendly</b> priority in line when it's busy · <b>Honored</b> book during Honored+ hours (served if a warlock is free) · <b>Revered</b> 5% off every summon, added to your rank discount (a Revered Dreadlord saves 30%) · <b>Exalted</b> every 10th summon free. Rank rewards riding a lot now; reputation rewards riding with us over time.</p></details>
     <details><summary>Why speed matters</summary><p>There are always more riders waiting: at peak, 20+ requests a minute, and every summon takes a warlock and two clickers. Accept the invite and the summon within 15 seconds each. Slower costs reputation; quick riders never lose a point. It's the only way we can keep the line moving for everyone.</p></details>
     <details><summary>Is this allowed?</summary><p>Yes. It's a player service paid in in-game gold only, like any summoning or portal seller in trade chat. We never take real money.</p></details>
     <details><summary>Can my guild partner with Voidtaxi?</summary><p>Whisper Voidtaxi Booking in game or ask in the <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Void Taxi Discord</a>. Guild runs, raid nights and bulk bookings welcome.</p></details>
@@ -466,7 +466,7 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const cmdFor = id => `/w ${desk} vt: ${id === "chain" ? "chain" : names[id]}`;
 
 function stateText(id) {
-  if (offline) return ["", standby ? "Standby: Honored+ in the addon" : "Voidtaxi is offline"];
+  if (offline) return ["", standby ? "Honored+: book in the addon" : "Voidtaxi is Touching Grass"];
   if (bagShut(id)) return ["", `Offline: opens in ${Math.ceil((3600 - bagSec()) / 60)} min`];
   if (!status) return ["", ""];
   return status.has(id) ? ["on", "Warlock on duty now"] : ["", "No warlock right now"];
@@ -655,7 +655,7 @@ document.addEventListener("submit", async e => {
   const what = (e.submitter && e.submitter.value) || f.dataset.stop;
   msg.classList.remove("ok", "err");
   if (!NAME_RE.test(name)) { msg.textContent = "Type your character's name exactly as in game, like Shiny Pants."; msg.classList.add("err"); input.focus(); return; }
-  if (offline) { msg.textContent = standby ? "Voidtaxi is on standby: Honored+ riders can book in the Voidtaxi addon. Fully open at peak hours." : "Voidtaxi is offline right now. Check back soon!"; msg.classList.add("err"); return; }
+  if (offline) { msg.textContent = standby ? "Voidtaxi is Honored+: Honored and above can book in the Voidtaxi addon. Fully open at peak hours." : "Voidtaxi is Touching Grass right now. Check back soon!"; msg.classList.add("err"); return; }
   if ((SB.has(what) || what === "chain") && !bagOpen()) { msg.textContent = `Sleeping Bag stops book in the first 10 minutes of every hour (:00 to :10). ${bagText()}`; msg.classList.add("err"); return; }
   if (!signedIn()) { msg.textContent = "Sign in first, then tap Book."; msg.classList.add("err"); refreshAuth(); return; }
   f.querySelectorAll("button").forEach(b => b.disabled = true);
@@ -769,9 +769,9 @@ async function loadStatus() {
     if (d.prices) { Object.assign(PRICE, d.prices); showPrices(); }
     live.classList.toggle("on", !!status && status.size > 0);
     setSvc(standby ? "sb" : offline ? "off" : (d.service === "online" || (status && status.size > 0)) ? "on" : null);
-    txt.textContent = standby ? "Standby (off-peak): Honored+ can book in the addon, served if we can. Fully open at peak hours."
-      : offline ? "Voidtaxi is offline right now. Check back soon!"
-      : d.service === "online" ? "Voidtaxi is online. Every stop is open"
+    txt.textContent = standby ? "Honored+ (off-peak): Honored and above can book in the addon, served if we can. Fully open at peak hours."
+      : offline ? "Voidtaxi is Touching Grass right now. Check back soon!"
+      : d.service === "online" ? "Voidtaxi is Open. Every stop is open"
       : !status ? "Whisper Voidtaxi Booking “vt” in game for open stops"
       : status.size ? `${status.size} stop${status.size > 1 ? "s" : ""} staffed right now` : "No warlocks parked right now";
     renderPins();
@@ -799,7 +799,7 @@ function setSvc(mode) {
   if (mode === svcMode) return;
   svcMode = mode; svcI = Math.floor(Math.random() * 20);
   el.className = "svc " + mode;
-  document.getElementById("svcLbl").textContent = mode === "on" ? "ONLINE" : mode === "sb" ? "STANDBY" : "OFFLINE";
+  document.getElementById("svcLbl").textContent = mode === "on" ? "OPEN" : mode === "sb" ? "HONORED+" : "TOUCHING GRASS";
   svcQuip();
   clearInterval(svcTimer); svcTimer = setInterval(svcQuip, 7000);
 }
@@ -829,7 +829,7 @@ if (INBOX_URL) {
   f.insertBefore(ab, f.querySelector("button"));
   f.querySelector("button").textContent = "Send request";
   const step = document.querySelectorAll(".step");
-  step[0].querySelector("p").textContent = "Tap a pin or a row in the price list. Green means we're online.";
+  step[0].querySelector("p").textContent = "Tap a pin or a row in the price list. Green means we're open.";
   step[1].querySelector("h3").textContent = "Type your name, tap Book";
   step[1].querySelector("p").textContent = "Your character name as it shows in game. That's the whole booking.";
   step[2].querySelector("p").textContent = "We whisper you and send a group invite. Accept it, then the summon.";
