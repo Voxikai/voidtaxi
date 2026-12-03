@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "theramore"
- ],
+ "open": [],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -180,5 +178,5 @@
    ]
   }
  },
- "updated": "2026-12-03T07:00:46+00:00"
+ "updated": "2026-12-03T07:17:59+00:00"
 }
