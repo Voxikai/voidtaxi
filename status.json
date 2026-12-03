@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "offline",
  "open": [
   "everlook",
   "gadgetzan",
@@ -163,5 +163,5 @@
    ]
   }
  },
- "updated": "2026-12-03T20:24:32+00:00"
+ "updated": "2026-12-03T20:45:09+00:00"
 }
