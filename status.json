@@ -1,6 +1,7 @@
 {
  "service": "offline",
  "open": [
+  "dalaran",
   "gadgetzan",
   "moonglade",
   "sbarrens"
@@ -162,5 +163,5 @@
    ]
   }
  },
- "updated": "2026-12-03T20:54:14+00:00"
+ "updated": "2026-12-03T20:55:25+00:00"
 }
