@@ -1,6 +1,7 @@
 {
  "service": "offline",
  "open": [
+  "blackmawportal",
   "dalaran",
   "diremaul",
   "gadgetzan",
@@ -165,5 +166,5 @@
    ]
   }
  },
- "updated": "2026-12-03T20:58:12+00:00"
+ "updated": "2026-12-03T20:59:29+00:00"
 }
