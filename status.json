@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "bootybay",
   "brm",
   "dalaran",
   "theramore"
@@ -166,5 +165,5 @@
    ]
   }
  },
- "updated": "2026-12-03T05:36:44+00:00"
+ "updated": "2026-12-03T05:37:59+00:00"
 }
