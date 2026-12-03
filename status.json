@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "stormwind"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -158,5 +160,5 @@
    ]
   }
  },
- "updated": "2026-12-03T21:32:40+00:00"
+ "updated": "2026-12-03T21:40:41+00:00"
 }
