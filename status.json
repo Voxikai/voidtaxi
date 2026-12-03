@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "standby",
  "open": [
   "brm",
   "dalaran",
@@ -165,5 +165,5 @@
    ]
   }
  },
- "updated": "2026-12-03T05:37:59+00:00"
+ "updated": "2026-12-03T05:39:36+00:00"
 }
