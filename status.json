@@ -2,8 +2,7 @@
  "service": "offline",
  "open": [
   "everlook",
-  "ironforge",
-  "stormwind"
+  "ironforge"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -162,5 +161,5 @@
    ]
   }
  },
- "updated": "2026-12-03T22:05:29+00:00"
+ "updated": "2026-12-03T22:11:18+00:00"
 }
