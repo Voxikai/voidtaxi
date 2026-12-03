@@ -1,5 +1,5 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
   "stormwind"
  ],
@@ -160,5 +160,5 @@
    ]
   }
  },
- "updated": "2026-12-03T21:40:41+00:00"
+ "updated": "2026-12-03T21:42:01+00:00"
 }
