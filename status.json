@@ -2,6 +2,7 @@
  "service": "online",
  "open": [
   "bootybay",
+  "brm",
   "darnassus",
   "everlook",
   "gadgetzan",
@@ -52,6 +53,7 @@
   "1ce7e50152b3:1796337113",
   "1e1830b5e729:1796339147",
   "2239da456068:1796340091",
+  "2239da456068:1796340891",
   "2717d5ea2a0c:1796339507",
   "2717d5ea2a0c:1796339586",
   "2717d5ea2a0c:1796339688",
@@ -71,6 +73,7 @@
   "6638ccfef7ab:1796336415",
   "66712e84dd9d:1796336226",
   "66712e84dd9d:1796337776",
+  "67feaa29a7d0:1796340863",
   "6d935ae6be0c:1796340184",
   "704646dbac62:1796339010",
   "748903be2a8d:1796322016",
@@ -102,10 +105,10 @@
  ],
  "stops": {
   "made": {
-   "ironforge": "Ironforge",
    "blastedlands": "Blasted Lands",
-   "blackmawportal": "Blackmaw (Portal)",
-   "silithus": "Silithus"
+   "silithus": "Silithus",
+   "ironforge": "Ironforge",
+   "blackmawportal": "Blackmaw (Portal)"
   },
   "gone": [
    "online"
@@ -186,15 +189,15 @@
     -8824.2,
     643.1
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -218,5 +221,5 @@
    ]
   }
  },
- "updated": "2026-12-03T23:33:47+00:00"
+ "updated": "2026-12-03T23:35:23+00:00"
 }
