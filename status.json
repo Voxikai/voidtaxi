@@ -1,8 +1,7 @@
 {
  "service": "offline",
  "open": [
-  "ironforge",
-  "moonglade"
+  "ironforge"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -181,5 +180,5 @@
    ]
   }
  },
- "updated": "2026-12-03T07:54:36+00:00"
+ "updated": "2026-12-03T07:56:47+00:00"
 }
