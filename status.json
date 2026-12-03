@@ -3,7 +3,6 @@
  "open": [
   "blackmawportal",
   "dalaran",
-  "diremaul",
   "thoradin"
  ],
  "prices": {
@@ -163,5 +162,5 @@
    ]
   }
  },
- "updated": "2026-12-03T21:26:42+00:00"
+ "updated": "2026-12-03T21:28:00+00:00"
 }
