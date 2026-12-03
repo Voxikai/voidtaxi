@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "offline",
  "open": [
   "brm",
   "theramore"
@@ -173,5 +173,5 @@
    ]
   }
  },
- "updated": "2026-12-03T05:56:44+00:00"
+ "updated": "2026-12-03T05:59:50+00:00"
 }
