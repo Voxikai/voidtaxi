@@ -3,8 +3,7 @@
  "open": [
   "everlook",
   "gadgetzan",
-  "moonglade",
-  "nijel"
+  "moonglade"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -163,5 +162,5 @@
    ]
   }
  },
- "updated": "2026-12-03T20:45:09+00:00"
+ "updated": "2026-12-03T20:51:39+00:00"
 }
