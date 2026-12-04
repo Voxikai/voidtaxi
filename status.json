@@ -1,8 +1,6 @@
 {
  "service": "online",
- "open": [
-  "brm"
- ],
+ "open": [],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -234,5 +232,5 @@
    ]
   }
  },
- "updated": "2026-12-04T00:04:09+00:00"
+ "updated": "2026-12-04T00:05:25+00:00"
 }
