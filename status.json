@@ -1,6 +1,8 @@
 {
  "service": "online",
- "open": [],
+ "open": [
+  "everlook"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -20,6 +22,7 @@
   "moonglade": "3g",
   "nijel": "2g",
   "sbarrens": "2g",
+  "scholomance": "3g",
   "silithus": "3g",
   "stonetalon": "2g",
   "stormwind": "2g",
@@ -28,16 +31,31 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [],
+ "done": [
+  "211bf4c01e1a:1796398646",
+  "4e123470f62f:1796398628",
+  "60a517c90838:1796401650",
+  "63011a718dc9:1796401353",
+  "66f4bc8fda6b:1796397612",
+  "8620ceb09367:1796401768",
+  "8c4ee4919298:1796402256",
+  "ceec4d183ccd:1796400594",
+  "debc6bc76275:1796397997",
+  "fdf889df5f32:1796400595"
+ ],
  "stops": {
   "made": {
    "blastedlands": "Blasted Lands",
    "silithus": "Silithus",
    "ironforge": "Ironforge",
-   "blackmawportal": "Blackmaw (Portal)"
+   "blackmawportal": "Blackmaw (Portal)",
+   "stops": "Stops",
+   "stop": "Stop",
+   "stormwind": "Stormwind"
   },
   "gone": [
-   "online"
+   "online",
+   "scholomance"
   ],
   "world": {
    "bootybay": [
@@ -147,5 +165,5 @@
    ]
   }
  },
- "updated": "2026-12-04T05:36:02+00:00"
+ "updated": "2026-12-04T16:38:26+00:00"
 }
