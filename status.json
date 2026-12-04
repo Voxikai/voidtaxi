@@ -1,5 +1,5 @@
 {
- "service": "online",
+ "service": "offline",
  "open": [
   "everlook"
  ],
@@ -168,5 +168,5 @@
    ]
   }
  },
- "updated": "2026-12-04T17:19:49+00:00"
+ "updated": "2026-12-04T17:28:44+00:00"
 }
