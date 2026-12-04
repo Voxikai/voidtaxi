@@ -1,8 +1,7 @@
 {
  "service": "online",
  "open": [
-  "everlook",
-  "gadgetzan"
+  "everlook"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -180,5 +179,5 @@
    ]
   }
  },
- "updated": "2026-12-04T18:33:38+00:00"
+ "updated": "2026-12-04T18:48:34+00:00"
 }
