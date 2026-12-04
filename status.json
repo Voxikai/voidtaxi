@@ -1,8 +1,7 @@
 {
  "service": "online",
  "open": [
-  "brm",
-  "everlook"
+  "brm"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -235,5 +234,5 @@
    ]
   }
  },
- "updated": "2026-12-04T00:02:04+00:00"
+ "updated": "2026-12-04T00:04:09+00:00"
 }
