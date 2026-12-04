@@ -3,8 +3,7 @@
  "open": [
   "brm",
   "everlook",
-  "hyjal",
-  "lightshope"
+  "hyjal"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -237,5 +236,5 @@
    ]
   }
  },
- "updated": "2026-12-03T23:56:25+00:00"
+ "updated": "2026-12-04T00:00:48+00:00"
 }
