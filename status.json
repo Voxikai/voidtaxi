@@ -29,9 +29,7 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [
-  "0d94726fc97e:1796652774"
- ],
+ "done": [],
  "stops": {
   "made": {
    "blastedlands": "Blasted Lands",
@@ -155,5 +153,5 @@
    ]
   }
  },
- "updated": "2026-12-07T20:11:30+00:00"
+ "updated": "2026-12-07T20:13:07+00:00"
 }
