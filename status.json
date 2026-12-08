@@ -12,8 +12,7 @@
   "lightshope",
   "sbarrens",
   "silithus",
-  "theramore",
-  "thoradin"
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -319,5 +318,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T07:04:07+00:00"
+ "updated": "2026-12-08T07:05:09+00:00"
 }
