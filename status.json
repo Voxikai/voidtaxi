@@ -13,8 +13,7 @@
   "nijel",
   "scholomance",
   "silithus",
-  "theramore",
-  "thoradin"
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -45,9 +44,9 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "1589cf6d3bc5:1796707291",
   "19a8b6b08852:1796709635",
   "19a8b6b08852:1796711219",
+  "19a8b6b08852:1796715739",
   "2782cfda1ce0:1796711910",
   "2782cfda1ce0:1796712188",
   "288d2d952e9c:1796710204",
@@ -325,5 +324,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T07:41:50+00:00"
+ "updated": "2026-12-08T07:42:55+00:00"
 }
