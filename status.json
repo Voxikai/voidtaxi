@@ -1,6 +1,8 @@
 {
  "service": "offline",
- "open": [],
+ "open": [
+  "gadgetzan"
+ ],
  "prices": {
   "blackmawportal": "3g",
   "blastedlands": "2g",
@@ -29,7 +31,9 @@
   "thorium": "2g"
  },
  "desk": "Voidtaxi Booking",
- "done": [],
+ "done": [
+  "2c445f983e61:1796739987"
+ ],
  "stops": {
   "made": {
    "blackmawportal": "Blackmaw (Portal)",
@@ -159,5 +163,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T13:43:51+00:00"
+ "updated": "2026-12-08T14:26:49+00:00"
 }
