@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "blackmawportal",
-  "blastedlands",
   "bootybay",
   "dalaran",
   "diremaul",
@@ -236,5 +235,5 @@
    ]
   }
  },
- "updated": "2026-12-08T06:08:50+00:00"
+ "updated": "2026-12-08T06:12:28+00:00"
 }
