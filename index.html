@@ -629,6 +629,18 @@ function openPin(id) {
   map.setView(m.getLatLng(), Math.max(map.getZoom(), -1));
   m.openPopup();
 }
+// A link from Discord (or anywhere): voidtaxi.com/#book-gadgetzan opens that stop's booking card.
+// Tried again after the live status loads, because stops added in game only get their pin then.
+let hashDone = "";
+function openFromHash() {
+  const m = /^#book-([a-z0-9]+)$/.exec(location.hash || "");
+  if (!m || !map || hashDone === m[1]) return;
+  const id = m[1] === "chain" ? "sbarrens" : m[1];
+  if (!markers[id]) return;
+  hashDone = m[1];
+  openPin(id);
+}
+window.addEventListener("hashchange", () => { hashDone = ""; openFromHash(); });
 
 document.addEventListener("click", async e => {
   const pickBtn = e.target.closest("[data-pick]");
@@ -767,6 +779,7 @@ async function loadStatus() {
     if (d.desk) desk = d.desk;
     checkSummoned(d.done).catch(() => {});
     if (d.prices) { Object.assign(PRICE, d.prices); showPrices(); }
+    openFromHash();
     live.classList.toggle("on", !!status && status.size > 0);
     setSvc(standby ? "sb" : offline ? "off" : (d.service === "online" || (status && status.size > 0)) ? "on" : null);
     txt.textContent = standby ? "Honored+ (off-peak): Honored and above can book in the addon, served if we can. Fully open at peak hours."
@@ -895,6 +908,7 @@ document.getElementById("joinform").addEventListener("submit", async e => {
 
 initMap();
 renderPins();
+openFromHash();
 // Live: every 30 seconds while the page is open, and right away when you come back to the tab.
 loadStatus();
 setInterval(() => { if (!document.hidden) loadStatus(); }, 30000);
@@ -919,6 +933,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) load
     refreshAuth();
     note(`Signed in as <b>${esc(ans.name)}</b>. Pick a stop and tap Book.`);
     if (hash) { const el = document.querySelector(hash); if (el) el.scrollIntoView(); }
+    hashDone = ""; openFromHash();
   } catch { note("Sign-in didn't work. Try again in a moment."); }
 })();
 </script>
