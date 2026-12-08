@@ -5,12 +5,12 @@
   "blastedlands",
   "bootybay",
   "dalaran",
-  "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
   "ironforge",
   "lightshope",
+  "moonglade",
   "theramore"
  ],
  "prices": {
@@ -101,10 +101,10 @@
    "silithus": "Silithus",
    "scholomance": "Scholomance",
    "ironforge": "Ironforge",
-   "blastedlands": "Blasted Lands"
+   "blastedlands": "Blasted Lands",
+   "moonglade": "Moonglade"
   },
   "gone": [
-   "moonglade",
    "online",
    "stop",
    "stops",
@@ -218,5 +218,5 @@
    ]
   }
  },
- "updated": "2026-12-08T05:49:57+00:00"
+ "updated": "2026-12-08T05:51:50+00:00"
 }
