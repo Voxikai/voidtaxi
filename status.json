@@ -11,8 +11,8 @@
   "ironforge",
   "lightshope",
   "loch",
+  "sbarrens",
   "silithus",
-  "stonetalon",
   "theramore",
   "thoradin"
  ],
@@ -320,5 +320,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T07:00:33+00:00"
+ "updated": "2026-12-08T07:01:57+00:00"
 }
