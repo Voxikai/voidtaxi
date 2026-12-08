@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "blackmawportal",
   "bootybay",
   "dalaran",
   "diremaul",
@@ -235,5 +234,5 @@
    ]
   }
  },
- "updated": "2026-12-08T06:12:28+00:00"
+ "updated": "2026-12-08T06:14:17+00:00"
 }
