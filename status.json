@@ -3,7 +3,6 @@
  "open": [
   "bootybay",
   "brm",
-  "dalaran",
   "darnassus",
   "diremaul",
   "everlook",
@@ -57,7 +56,9 @@
   "28ed2d39fe05:1796707098",
   "3bc1a66d2a18:1796705868",
   "3bc1a66d2a18:1796706320",
+  "48b2bc0ae065:1796707408",
   "4a2278657439:1796707221",
+  "4b0ae4ba4fcc:1796707394",
   "66b904c02e22:1796706140",
   "6bc9d0f2913c:1796705948",
   "6bc9d0f2913c:1796706419",
@@ -73,15 +74,16 @@
   "8f06b6b2bfd5:1796707163",
   "94245ac87e2e:1796707285",
   "c4e6bec14f09:1796705722",
-  "c965b6bfe633:1796706228"
+  "c965b6bfe633:1796706228",
+  "d0b61f80a448:1796707373"
  ],
  "stops": {
   "made": {
-   "blastedlands": "Blasted Lands",
+   "blackmawportal": "Blackmaw (Portal)",
    "silithus": "Silithus",
    "scholomance": "Scholomance",
    "ironforge": "Ironforge",
-   "blackmawportal": "Blackmaw (Portal)"
+   "blastedlands": "Blasted Lands"
   },
   "gone": [
    "moonglade",
@@ -166,15 +168,15 @@
     -8824.2,
     643.1
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -198,5 +200,5 @@
    ]
   }
  },
- "updated": "2026-12-08T05:22:11+00:00"
+ "updated": "2026-12-08T05:23:47+00:00"
 }
