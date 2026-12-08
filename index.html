@@ -420,7 +420,8 @@ function authHtml() {
   const a = loadAuth();
   if (a) return `<p class="authed">Signed in as <b>${esc(a.name)}</b> (${esc(a.via)}) · <button type="button" data-signout>sign out</button></p>`;
   let h = `<div class="auth"><p class="lead">Sign in once so nobody can book under your character's name.</p>`;
-  if (authCfg.discord) h += `<button class="sso discord" type="button" data-signin="discord">Sign in with Discord</button>`;
+  // (Discord sign-in is for the crew form; bookings use Battle.net whenever that is set up, so a booking is for your own character)
+  if (authCfg.discord && !authCfg.bnet) h += `<button class="sso discord" type="button" data-signin="discord">Sign in with Discord</button>`;
   if (authCfg.bnet) h += `<button class="sso bnet" type="button" data-signin="bnet">Sign in with Battle.net</button>`;
   return h + `</div>`;
 }
