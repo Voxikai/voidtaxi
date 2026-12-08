@@ -3,7 +3,6 @@
  "open": [
   "gadgetzan",
   "hyjal",
-  "ironforge",
   "lightshope",
   "stormwind"
  ],
@@ -170,5 +169,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T14:58:49+00:00"
+ "updated": "2026-12-08T15:00:00+00:00"
 }
