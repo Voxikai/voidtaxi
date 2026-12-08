@@ -2,8 +2,7 @@
  "service": "offline",
  "open": [
   "hyjal",
-  "lightshope",
-  "stormwind"
+  "lightshope"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -168,5 +167,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T15:01:05+00:00"
+ "updated": "2026-12-08T15:14:35+00:00"
 }
