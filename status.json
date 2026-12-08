@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "blastedlands",
   "lightshope",
   "scholomance",
   "theramore"
@@ -315,5 +314,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T08:09:45+00:00"
+ "updated": "2026-12-08T08:11:07+00:00"
 }
