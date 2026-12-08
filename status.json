@@ -3,6 +3,7 @@
  "open": [
   "bootybay",
   "brm",
+  "dalaran",
   "diremaul",
   "everlook",
   "gadgetzan",
@@ -316,5 +317,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T06:50:31+00:00"
+ "updated": "2026-12-08T06:51:51+00:00"
 }
