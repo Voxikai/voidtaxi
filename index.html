@@ -668,6 +668,7 @@ document.addEventListener("submit", async e => {
   msg.classList.remove("ok", "err");
   if (!NAME_RE.test(name)) { msg.textContent = "Type your character's name exactly as in game, like Shiny Pants."; msg.classList.add("err"); input.focus(); return; }
   if (offline) { msg.textContent = standby ? "Voidtaxi is Honored+: Honored and above can book in the Voidtaxi addon. Fully open at peak hours." : "Voidtaxi is Touching Grass right now. Check back soon!"; msg.classList.add("err"); return; }
+  if (status && !status.has(what === "chain" ? "sbarrens" : what)) { msg.textContent = "No warlock is at that stop right now. Pick a stop marked on duty."; msg.classList.add("err"); return; }
   if ((SB.has(what) || what === "chain") && !bagOpen()) { msg.textContent = `Sleeping Bag stops book in the first 10 minutes of every hour (:00 to :10). ${bagText()}`; msg.classList.add("err"); return; }
   if (!signedIn()) { msg.textContent = "Sign in first, then tap Book."; msg.classList.add("err"); refreshAuth(); return; }
   f.querySelectorAll("button").forEach(b => b.disabled = true);
@@ -771,7 +772,9 @@ async function loadStatus() {
     offline = d.service === "offline" || d.service === "standby";
     standby = d.service === "standby";
     online = d.service === "online";
-    if (d.service === "online") status = new Set(Object.keys(names).filter(id => id !== "chain"));
+    // (live: the inbox adds up what every summoner is covering right now, so Open shows only those stops)
+    if (d.service === "online" && d.live) status = new Set((d.open || []).map(n => byKey[norm(n)]).filter(Boolean));
+    else if (d.service === "online") status = new Set(Object.keys(names).filter(id => id !== "chain"));
     else if (offline) status = new Set();
     else {
       const fresh = d.updated && (Date.now() - Date.parse(d.updated)) < 45 * 60000;
@@ -785,7 +788,7 @@ async function loadStatus() {
     setSvc(standby ? "sb" : offline ? "off" : (d.service === "online" || (status && status.size > 0)) ? "on" : null);
     txt.textContent = standby ? "Honored+ (off-peak): Honored and above can book in the addon, served if we can. Fully open at peak hours."
       : offline ? "Voidtaxi is Touching Grass right now. Check back soon!"
-      : d.service === "online" ? "Voidtaxi is Open. Every stop is open"
+      : d.service === "online" ? (d.live ? `Voidtaxi is Open. ${status.size} stop${status.size === 1 ? "" : "s"} open right now` : "Voidtaxi is Open. Every stop is open")
       : !status ? "Whisper Voidtaxi Booking “vt” in game for open stops"
       : status.size ? `${status.size} stop${status.size > 1 ? "s" : ""} staffed right now` : "No warlocks parked right now";
     renderPins();
