@@ -3,7 +3,9 @@
  "open": [
   "diremaul",
   "gadgetzan",
+  "hyjal",
   "ironforge",
+  "lightshope",
   "stormwind"
  ],
  "prices": {
@@ -169,5 +171,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T14:55:19+00:00"
+ "updated": "2026-12-08T14:56:42+00:00"
 }
