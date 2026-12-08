@@ -13,7 +13,8 @@
   "loch",
   "nijel",
   "silithus",
-  "stonetalon"
+  "stonetalon",
+  "thoradin"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -190,5 +191,5 @@
    ]
   }
  },
- "updated": "2026-12-08T05:16:19+00:00"
+ "updated": "2026-12-08T05:17:23+00:00"
 }
