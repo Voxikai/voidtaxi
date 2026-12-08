@@ -4,13 +4,13 @@
   "blackmawportal",
   "blastedlands",
   "bootybay",
+  "dalaran",
   "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
   "ironforge",
   "lightshope",
-  "loch",
   "thoradin"
  ],
  "prices": {
@@ -85,6 +85,7 @@
   "8883cf16a504:1796707038",
   "8f06b6b2bfd5:1796707163",
   "94245ac87e2e:1796707285",
+  "b3cba97b37af:1796708727",
   "c4e6bec14f09:1796705722",
   "c965b6bfe633:1796706228",
   "d0b61f80a448:1796707373",
@@ -108,8 +109,8 @@
   "world": {
    "bootybay": [
     0,
-    -14461,
-    503
+    -14444.5,
+    503.6
    ],
    "moonglade": [
     1,
@@ -213,5 +214,5 @@
    ]
   }
  },
- "updated": "2026-12-08T05:44:27+00:00"
+ "updated": "2026-12-08T05:45:35+00:00"
 }
