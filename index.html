@@ -149,6 +149,11 @@ kbd { font: 500 .85em var(--mono); background: #0d0915; border: 1px solid var(--
 .auth .sso.bnet { background: #148eff; }
 .auth .sso:hover { filter: brightness(1.1); }
 .authed { margin: 0; font-size: .78rem; color: var(--muted); }
+#joindiscord { display: flex; align-items: center; gap: 8px; min-height: 37px; font-weight: 400; font-size: .9rem; color: var(--ink); }
+#joindiscord b { color: var(--fel); font-weight: 600; }
+#joindiscord .sso { font: 700 .9rem var(--body); color: #fff; background: #5865f2; border: 0; border-radius: 8px; padding: 9px 14px; cursor: pointer; width: 100%; }
+#joindiscord .sso:hover { filter: brightness(1.1); }
+#joindiscord .lnk { font: inherit; font-size: .8rem; color: var(--void); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .authed b { color: var(--fel); font-weight: 600; }
 .authed button { font: inherit; color: var(--void); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .mybook { position: fixed; left: 0; right: 0; bottom: 16px; margin: 0 auto; width: max-content; z-index: 1200; display: flex; align-items: center; gap: 12px; max-width: calc(100% - 32px); background: var(--card); border: 1px solid var(--void); border-radius: 12px; padding: 10px 12px 10px 14px; box-shadow: 0 8px 28px rgba(0,0,0,.5); font-size: .92rem; }
@@ -322,7 +327,7 @@ footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 30
     </form>
     <form class="req" id="joinform" novalidate>
       <div class="reqhead" id="join"><h3>Run your own summon team: join the Voidtaxi crew</h3><p><b>We train you.</b> Never run a summoning team? We'll walk you through everything: setting up your accounts and windows, our addons and macros, and working the Voidtaxi board until you're summoning riders on your own.</p><p><b>The setup:</b> a warlock with Ritual of Summoning plus 2 clickers. Optimal is 3 accounts of your own (one Battle.net is fine), so you're independent. Lock with friends as clickers? Talk to us, we're working on how that fits. Selling mage portals or Scrolls of Liminal Passage? Reach out too.</p><p>Send the form below, or say hi in <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">#join-the-crew</a> on our Discord. We're set up to run on every ruleset: any region, faction or realm type. Tell us where you play. We follow up on Discord, so your Discord name and BattleTag are how we reach you.</p></div>
-      <label><span>Discord username</span><input name="discord" maxlength="40" placeholder="e.g. voximus" autocomplete="off"></label>
+      <label><span>Discord</span><input name="discord" maxlength="40" placeholder="e.g. voximus" autocomplete="off"><span id="joindiscord" hidden></span></label>
       <label><span>Battle.net BattleTag</span><input name="btag" maxlength="30" placeholder="e.g. Vox#1234" autocomplete="off"></label>
       <label><span>Your warlock or main character</span><input name="name" maxlength="25" placeholder="First Last" autocomplete="off"></label>
       <label><span>Region, faction, realm type</span><input name="where" maxlength="40" placeholder="e.g. NA Horde PvP" autocomplete="off"></label>
@@ -383,7 +388,25 @@ async function postInbox(payload) {   // same as sendInbox, but reads the inbox'
   const r = await fetch(INBOX_URL, { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) });
   return (await r.text()).trim();
 }
-function startSignIn(prov) {
+// Crew form: the applicant signs in with Discord, so the crew gets a real account to message (not a typed
+// name). Kept apart from the booking sign-in, so a Battle.net booking session stays as it is.
+const JOIN_KEY = "vt_auth_join", JOIN_DRAFT = "vt_join_draft";
+const loadJoin = () => {
+  try { const a = JSON.parse(localStorage.getItem(JOIN_KEY) || "null"); if (a && a.x > Date.now()) return a; } catch {}
+  const b = loadAuth(); return b && b.via === "discord" ? b : null;
+};
+const saveJoin = a => { try { a ? localStorage.setItem(JOIN_KEY, JSON.stringify(a)) : localStorage.removeItem(JOIN_KEY); } catch {} };
+function refreshJoin() {
+  const f = document.getElementById("joinform"), box = document.getElementById("joindiscord");
+  if (!f || !box) return;
+  const on = !!authCfg.discord, a = on && loadJoin();
+  f.discord.hidden = on; box.hidden = !on;
+  if (!on) return;
+  box.innerHTML = a ? `<span>Signed in as <b>${esc(a.name)}</b></span> <button type="button" class="lnk" data-joinout>change</button>`
+    : `<button type="button" class="sso" data-joinsign>Sign in with Discord</button>`;
+}
+function startSignIn(prov, purpose) {
+  try { purpose ? sessionStorage.setItem("vt_oauth_for", purpose) : sessionStorage.removeItem("vt_oauth_for"); } catch {}
   const a = new Uint8Array(12); crypto.getRandomValues(a);
   const nonce = [...a].map(x => x.toString(16).padStart(2, "0")).join(""), state = prov + "." + nonce;
   try { sessionStorage.setItem("vt_oauth", state); sessionStorage.setItem("vt_oauth_back", location.hash || ""); } catch {}
@@ -408,7 +431,15 @@ function refreshAuth() {
 document.addEventListener("click", e => {
   const s = e.target.closest("[data-signin]");
   if (s) { startSignIn(s.dataset.signin); return; }
-  if (e.target.closest("[data-signout]")) { saveAuth(null); refreshAuth(); }
+  if (e.target.closest("[data-signout]")) { saveAuth(null); refreshAuth(); refreshJoin(); }
+  if (e.target.closest("[data-joinsign]")) {
+    const f = document.getElementById("joinform"), d = {};
+    ["btag", "name", "where", "accounts", "about"].forEach(k => { d[k] = f[k].value; });
+    try { sessionStorage.setItem(JOIN_DRAFT, JSON.stringify(d)); } catch {}   // (what they typed so far comes back after Discord)
+    location.hash = "#join";
+    startSignIn("discord", "join");
+  }
+  if (e.target.closest("[data-joinout]")) { saveJoin(null); const b = loadAuth(); if (b && b.via === "discord") saveAuth(null); refreshAuth(); refreshJoin(); }
 });
 
 const LINES = [
@@ -905,15 +936,18 @@ document.getElementById("joinform").addEventListener("submit", async e => {
   const discord = (f.discord.value || "").trim().replace(/^@/, "").replace(/\s+/g, " ").slice(0, 40);
   const btag = (f.btag.value || "").trim().replace(/\s+/g, "").slice(0, 30);
   const accounts = (f.accounts.value || "").replace(/\D/g, "").slice(0, 2);
-  if (discord.length < 2) { msg.textContent = "Type your Discord username so we can reach you."; msg.classList.add("err"); f.discord.focus(); return; }
+  const jw = authCfg.discord ? loadJoin() : null;
+  if (authCfg.discord && !jw) { msg.textContent = "Sign in with Discord first, so we can reach you."; msg.classList.add("err"); return; }
+  if (!jw && discord.length < 2) { msg.textContent = "Type your Discord username so we can reach you."; msg.classList.add("err"); f.discord.focus(); return; }
   if (!/^[^#]{2,16}#\d{3,7}$/.test(btag)) { msg.textContent = "Type your BattleTag, like Vox#1234."; msg.classList.add("err"); f.btag.focus(); return; }
   if (!where) { msg.textContent = "Tell us where you play, like NA Horde PvP."; msg.classList.add("err"); f.where.focus(); return; }
   if (!accounts) { msg.textContent = "How many WoW accounts can you run at once?"; msg.classList.add("err"); f.accounts.focus(); return; }
   btn.disabled = true;
   try {
-    await sendInbox({ kind: "join", name, stop: where, note: about, discord, btag, accounts, website: f.website.value });
+    await sendInbox({ kind: "join", name, stop: where, note: about, discord: jw ? jw.name : discord, btag, accounts, auth: jw ? jw.token : "", website: f.website.value });
     saveName(name);
-    msg.textContent = `Thanks, ${name}! We'll reach out to ${discord} on Discord.`;
+    msg.textContent = `Thanks, ${name}! We'll reach out to ${jw ? jw.name : discord} on Discord.`;
+    try { sessionStorage.removeItem(JOIN_DRAFT); } catch {}
     f.about.value = "";
   } catch { msg.textContent = "That didn't send. Try again in a moment."; msg.classList.add("err"); }
   btn.disabled = false;
@@ -931,17 +965,28 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) load
 (async () => {
   if (!INBOX_URL) return;
   const qs = new URLSearchParams(location.search), code = qs.get("code"), state = qs.get("state"), back = qs.has("state") || qs.has("error");
-  let want = "", hash = "";
-  try { want = sessionStorage.getItem("vt_oauth") || ""; hash = sessionStorage.getItem("vt_oauth_back") || ""; sessionStorage.removeItem("vt_oauth"); } catch {}
+  let want = "", hash = "", purpose = "";
+  try { want = sessionStorage.getItem("vt_oauth") || ""; hash = sessionStorage.getItem("vt_oauth_back") || ""; purpose = sessionStorage.getItem("vt_oauth_for") || ""; sessionStorage.removeItem("vt_oauth"); sessionStorage.removeItem("vt_oauth_for"); } catch {}
   if (back) history.replaceState(null, "", location.pathname + hash);
   try { const r = await fetch(INBOX_URL + "?authcfg=1&t=" + Date.now(), { cache: "no-store" }); authCfg = Object.assign(authCfg, await r.json()); } catch {}
-  refreshAuth();
+  refreshAuth(); refreshJoin();
+  try {   // (the crew form as they left it before signing in)
+    const d = JSON.parse(sessionStorage.getItem(JOIN_DRAFT) || "null"), f = document.getElementById("joinform");
+    if (d && f) Object.keys(d).forEach(k => { if (f[k] && !f[k].value) f[k].value = d[k]; });
+  } catch {}
   if (!back) return;
-  const note = t => { showMyBooking(t); };
+  const joinMsg = document.getElementById("joinmsg");
+  const note = purpose === "join" ? t => { joinMsg.className = "reqmsg"; joinMsg.innerHTML = t; const el = document.getElementById("join"); if (el) el.scrollIntoView(); } : t => { showMyBooking(t); };
   if (!code || !state || state !== want) { note("Sign-in didn't finish. Tap a sign-in button to try again."); return; }
   try {
     const ans = JSON.parse(await postInbox({ kind: "auth", provider: state.split(".")[0], code }));
     if (!ans.ok) { note(ans.error === "blocked" ? "This account can't book with Voidtaxi." : "Sign-in didn't work. Try again in a moment."); return; }
+    if (purpose === "join") {
+      saveJoin({ token: ans.token, name: ans.name, via: ans.via, x: Date.now() + 29 * 864e5 });
+      refreshJoin();
+      note(`Signed in as <b>${esc(ans.name)}</b>. Finish the form and tap Send.`);
+      return;
+    }
     saveAuth({ token: ans.token, name: ans.name, via: ans.via, x: Date.now() + 29 * 864e5, chars: Array.isArray(ans.bookable) ? ans.bookable : null });
     refreshAuth();
     note(`Signed in as <b>${esc(ans.name)}</b>. Pick a stop and tap Book.`);
