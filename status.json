@@ -1,8 +1,7 @@
 {
  "service": "online",
  "open": [
-  "dalaran",
-  "gadgetzan"
+  "dalaran"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -189,5 +188,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T18:25:04+00:00"
+ "updated": "2026-12-08T18:54:08+00:00"
 }
