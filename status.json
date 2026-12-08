@@ -4,7 +4,6 @@
   "blackmawportal",
   "blastedlands",
   "everlook",
-  "hyjal",
   "lightshope",
   "scholomance",
   "theramore"
@@ -318,5 +317,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T08:05:57+00:00"
+ "updated": "2026-12-08T08:06:59+00:00"
 }
