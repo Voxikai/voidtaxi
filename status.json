@@ -3,7 +3,10 @@
  "open": [
   "diremaul",
   "gadgetzan",
-  "ironforge"
+  "ironforge",
+  "lightshope",
+  "moonglade",
+  "stormwind"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -35,6 +38,8 @@
  "desk": "Voidtaxi Booking",
  "done": [
   "2c445f983e61:1796739987",
+  "3a22655e1a0a:1796739911",
+  "e7056f1ebdfd:1796739894",
   "eb36caaf965d:1796740198"
  ],
  "stops": {
@@ -43,14 +48,14 @@
    "silithus": "Silithus",
    "scholomance": "Scholomance",
    "ironforge": "Ironforge",
+   "stormwind": "Stormwind",
    "blastedlands": "Blasted Lands",
    "moonglade": "Moonglade"
   },
   "gone": [
    "online",
    "stop",
-   "stops",
-   "stormwind"
+   "stops"
   ],
   "world": {
    "bootybay": [
@@ -166,5 +171,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T14:30:41+00:00"
+ "updated": "2026-12-08T14:32:09+00:00"
 }
