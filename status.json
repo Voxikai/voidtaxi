@@ -2,11 +2,11 @@
  "service": "online",
  "open": [
   "bootybay",
-  "darnassus",
   "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
+  "ironforge",
   "lightshope",
   "loch",
   "sbarrens",
@@ -60,6 +60,7 @@
   "3bc1a66d2a18:1796706320",
   "4088bf11a3c3:1796707833",
   "48b2bc0ae065:1796707408",
+  "48b2bc0ae065:1796708255",
   "4a2278657439:1796707221",
   "4b0ae4ba4fcc:1796707394",
   "66b904c02e22:1796706140",
@@ -210,5 +211,5 @@
    ]
   }
  },
- "updated": "2026-12-08T05:36:33+00:00"
+ "updated": "2026-12-08T05:37:41+00:00"
 }
