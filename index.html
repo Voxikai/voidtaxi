@@ -321,10 +321,13 @@ footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 30
       <p class="reqmsg" id="reqmsg" role="status"></p>
     </form>
     <form class="req" id="joinform" novalidate>
-      <div class="reqhead" id="join"><h3>Run your own summon team: join the Voidtaxi crew</h3><p><b>We train you.</b> Never run a summoning team? We'll walk you through everything: setting up your accounts and windows, our addons and macros, and working the Voidtaxi board until you're summoning riders on your own.</p><p><b>What you need:</b> 3 WoW accounts. They can all be on one Battle.net account. One is a warlock with Ritual of Summoning, the other two are clickers.</p><p>Send the form below, or say hi in <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">#join-the-crew</a> on our Discord. Our summoners serve NA Alliance PvE today; other realms and factions, tell us where you play.</p></div>
-      <label><span>Your character</span><input name="name" maxlength="25" placeholder="First Last" autocomplete="off"></label>
+      <div class="reqhead" id="join"><h3>Run your own summon team: join the Voidtaxi crew</h3><p><b>We train you.</b> Never run a summoning team? We'll walk you through everything: setting up your accounts and windows, our addons and macros, and working the Voidtaxi board until you're summoning riders on your own.</p><p><b>The setup:</b> a warlock with Ritual of Summoning plus 2 clickers. Optimal is 3 accounts of your own (one Battle.net is fine), so you're independent. Lock with friends as clickers? Talk to us, we're working on how that fits. Selling mage portals or Scrolls of Liminal Passage? Reach out too.</p><p>Send the form below, or say hi in <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">#join-the-crew</a> on our Discord. We're set up to run on every ruleset: any region, faction or realm type. Tell us where you play. We follow up on Discord, so your Discord name and BattleTag are how we reach you.</p></div>
+      <label><span>Discord username</span><input name="discord" maxlength="40" placeholder="e.g. voximus" autocomplete="off"></label>
+      <label><span>Battle.net BattleTag</span><input name="btag" maxlength="30" placeholder="e.g. Vox#1234" autocomplete="off"></label>
+      <label><span>Your warlock or main character</span><input name="name" maxlength="25" placeholder="First Last" autocomplete="off"></label>
       <label><span>Region, faction, realm type</span><input name="where" maxlength="40" placeholder="e.g. NA Horde PvP" autocomplete="off"></label>
-      <label class="wide"><span>About you, and how to reach you <small>(Discord name, in-game, etc.)</small></span><input name="about" maxlength="220" placeholder="e.g. 3 accounts ready, evenings EST. Discord: name" autocomplete="off"></label>
+      <label style="grid-column:1"><span>WoW accounts you can run at once</span><input name="accounts" maxlength="2" inputmode="numeric" placeholder="e.g. 3" autocomplete="off"></label>
+      <label><span>About you <small>(when you play, experience)</small></span><input name="about" maxlength="220" placeholder="e.g. evenings EST, lock is 60, two clickers ready" autocomplete="off"></label>
       <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="copy" type="submit">Send</button>
       <p class="reqmsg" id="joinmsg" role="status"></p>
@@ -339,7 +342,7 @@ footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 30
     <details><summary>Why speed matters</summary><p>There are always more riders waiting: at peak, 20+ requests a minute, and every summon takes a warlock and two clickers. Accept the invite and the summon within 15 seconds each. Slower costs reputation; quick riders never lose a point. It's the only way we can keep the line moving for everyone.</p></details>
     <details><summary>Is this allowed?</summary><p>Yes. It's a player service paid in in-game gold only, like any summoning or portal seller in trade chat. We never take real money.</p></details>
     <details><summary>Can my guild partner with Voidtaxi?</summary><p>Whisper Voidtaxi Booking in game or ask in the <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Void Taxi Discord</a>. Guild runs, raid nights and bulk bookings welcome.</p></details>
-    <details><summary>Can I join Voidtaxi as a summoner?</summary><p>Yes, and you don't need experience: we train new teams. You need 3 WoW accounts (all on one Battle.net is fine): a warlock with Ritual of Summoning and two clickers. Send the <a href="#join">Join the crew</a> form above or ask in <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">#join-the-crew</a>.</p></details>
+    <details><summary>Can I join Voidtaxi as a summoner?</summary><p>Yes, and you don't need experience: we train new teams. A team is a warlock with Ritual of Summoning and two clickers. Optimal is 3 WoW accounts of your own (all on one Battle.net is fine) so you're independent; if your clickers are friends, talk to us. Send the <a href="#join">Join the crew</a> form above or ask in <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">#join-the-crew</a>.</p></details>
   </section>
 
   <div class="mybook" id="mybook" role="status" hidden><span id="mybookText"></span></div>
@@ -899,12 +902,18 @@ document.getElementById("joinform").addEventListener("submit", async e => {
   const where = (f.where.value || "").trim().replace(/\s+/g, " ").slice(0, 40);
   const about = (f.about.value || "").trim().replace(/\s+/g, " ").slice(0, 220);
   if (!NAME_RE.test(name)) { msg.textContent = "Type your character's name, like Shiny Pants."; msg.classList.add("err"); nameInput.focus(); return; }
-  if (!about) { msg.textContent = "Tell us a little about you and how to reach you."; msg.classList.add("err"); f.about.focus(); return; }
+  const discord = (f.discord.value || "").trim().replace(/^@/, "").replace(/\s+/g, " ").slice(0, 40);
+  const btag = (f.btag.value || "").trim().replace(/\s+/g, "").slice(0, 30);
+  const accounts = (f.accounts.value || "").replace(/\D/g, "").slice(0, 2);
+  if (discord.length < 2) { msg.textContent = "Type your Discord username so we can reach you."; msg.classList.add("err"); f.discord.focus(); return; }
+  if (!/^[^#]{2,16}#\d{3,7}$/.test(btag)) { msg.textContent = "Type your BattleTag, like Vox#1234."; msg.classList.add("err"); f.btag.focus(); return; }
+  if (!where) { msg.textContent = "Tell us where you play, like NA Horde PvP."; msg.classList.add("err"); f.where.focus(); return; }
+  if (!accounts) { msg.textContent = "How many WoW accounts can you run at once?"; msg.classList.add("err"); f.accounts.focus(); return; }
   btn.disabled = true;
   try {
-    await sendInbox({ kind: "join", name, stop: where || "crew", note: about, website: f.website.value });
+    await sendInbox({ kind: "join", name, stop: where, note: about, discord, btag, accounts, website: f.website.value });
     saveName(name);
-    msg.textContent = `Thanks, ${name}! We'll be in touch.`;
+    msg.textContent = `Thanks, ${name}! We'll reach out to ${discord} on Discord.`;
     f.about.value = "";
   } catch { msg.textContent = "That didn't send. Try again in a moment."; msg.classList.add("err"); }
   btn.disabled = false;
