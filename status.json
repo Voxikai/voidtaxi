@@ -1,8 +1,7 @@
 {
  "service": "offline",
  "open": [
-  "scholomance",
-  "theramore"
+  "scholomance"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -313,5 +312,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T08:12:31+00:00"
+ "updated": "2026-12-08T08:13:33+00:00"
 }
