@@ -1,8 +1,9 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
   "dalaran",
-  "everlook"
+  "everlook",
+  "gadgetzan"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -33,6 +34,7 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
+  "3bc1a66d2a18:1796705868",
   "c4e6bec14f09:1796705722"
  ],
  "stops": {
@@ -158,5 +160,5 @@
    ]
   }
  },
- "updated": "2026-12-08T04:55:52+00:00"
+ "updated": "2026-12-08T04:57:57+00:00"
 }
