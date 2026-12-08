@@ -1,8 +1,9 @@
 {
- "service": "offline",
+ "service": "online",
  "open": [
   "diremaul",
-  "gadgetzan"
+  "gadgetzan",
+  "ironforge"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -33,7 +34,8 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "2c445f983e61:1796739987"
+  "2c445f983e61:1796739987",
+  "eb36caaf965d:1796740198"
  ],
  "stops": {
   "made": {
@@ -164,5 +166,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-08T14:29:11+00:00"
+ "updated": "2026-12-08T14:30:41+00:00"
 }
