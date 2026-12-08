@@ -683,6 +683,7 @@ document.addEventListener("submit", async e => {
       if (ans === "wrong ruleset") throw new Error("Voidtaxi runs on the Normal (PvE) ruleset. We can't group with or summon characters on other rulesets.");
       if (ans === "bnet only") { saveAuth(null); refreshAuth(); throw new Error("Bookings need a Battle.net sign-in, so we can check the character is yours. Sign in with Battle.net, then tap Book."); }
       if (ans === "blocked") throw new Error("Voidtaxi can't take bookings from this account.");
+      if (ans === "closed") throw new Error("Voidtaxi isn't open right now, so that booking didn't go through. Try again when we're Open.");
     } else await sendInbox({ kind: "book", name, stop, token });
     saveName(name);
     saveBooking({ name, stop, stopId: what, label: what === "chain" ? "the Sleeping Bag chain" : names[what], token, t: Date.now() });
