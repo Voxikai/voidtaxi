@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "bootybay",
   "diremaul",
   "gadgetzan",
   "lightshope",
@@ -322,5 +321,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T03:35:17+00:00"
+ "updated": "2026-12-11T03:36:22+00:00"
 }
