@@ -5,8 +5,7 @@
   "diremaul",
   "everlook",
   "gadgetzan",
-  "hyjal",
-  "theramore"
+  "hyjal"
  ],
  "prices": {
   "blackmawportal": "4g",
@@ -37,7 +36,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "76ebe6f499d4:1796966647",
   "77cefd0011e9:1796959584",
   "781c5f415e7f:1796951319",
   "781c5f415e7f:1796954653",
@@ -150,6 +148,7 @@
   "d0b61f80a448:1796968196",
   "d0cb1ecb4c7a:1796963311",
   "d276fb769da1:1796949642",
+  "d2d60ddec756:1796969017",
   "d2f09a58ceba:1796949284",
   "d2f09a58ceba:1796949367",
   "d403bdb5b53a:1796948001",
@@ -192,13 +191,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
-   "moonglade": "Moonglade",
-   "ironforge": "Ironforge",
+   "silithus": "Silithus",
    "blastedlands": "Blasted Lands",
    "scholomance": "Scholomance",
-   "everlook": "Everlook",
+   "ironforge": "Ironforge",
    "stormwind": "Stormwind",
-   "silithus": "Silithus"
+   "everlook": "Everlook",
+   "moonglade": "Moonglade"
   },
   "gone": [
    "online",
@@ -281,15 +280,15 @@
     -8822.5,
     643.8
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -319,5 +318,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T06:02:34+00:00"
+ "updated": "2026-12-11T06:04:08+00:00"
 }
