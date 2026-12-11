@@ -5,8 +5,7 @@
   "gadgetzan",
   "hyjal",
   "ironforge",
-  "lightshope",
-  "moonglade"
+  "lightshope"
  ],
  "prices": {
   "blackmawportal": "4g",
@@ -319,5 +318,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T06:50:34+00:00"
+ "updated": "2026-12-11T06:51:42+00:00"
 }
