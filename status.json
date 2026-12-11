@@ -1,5 +1,5 @@
 {
- "service": "standby",
+ "service": "online",
  "open": [
   "bootybay",
   "dalaran",
@@ -11,7 +11,6 @@
   "lightshope",
   "loch",
   "nijel",
-  "sbarrens",
   "silithus",
   "stonetalon",
   "stormwind",
@@ -289,5 +288,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:01:01+00:00"
+ "updated": "2026-12-11T01:02:11+00:00"
 }
