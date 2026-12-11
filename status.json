@@ -7,7 +7,6 @@
   "everlook",
   "gadgetzan",
   "hyjal",
-  "lightshope",
   "moonglade",
   "nijel",
   "silithus",
@@ -43,7 +42,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "7065ea5009fd:1796959144",
   "7065ea5009fd:1796959300",
   "7120f2985115:1796946422",
   "7120f2985115:1796947418",
@@ -80,6 +78,7 @@
   "8620ceb09367:1796946671",
   "875a9a34213f:1796946236",
   "8970bc38f669:1796948117",
+  "8a50eb16c659:1796965466",
   "8aac2981f6eb:1796952317",
   "8ab94bc678a1:1796948828",
   "8b0d02c3f28f:1796964254",
@@ -198,13 +197,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
-   "moonglade": "Moonglade",
-   "everlook": "Everlook",
+   "blastedlands": "Blasted Lands",
    "silithus": "Silithus",
    "scholomance": "Scholomance",
-   "ironforge": "Ironforge",
+   "everlook": "Everlook",
    "stormwind": "Stormwind",
-   "blastedlands": "Blasted Lands"
+   "ironforge": "Ironforge",
+   "moonglade": "Moonglade"
   },
   "gone": [
    "online",
@@ -287,15 +286,15 @@
     -8822.5,
     643.8
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -325,5 +324,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T05:02:21+00:00"
+ "updated": "2026-12-11T05:04:40+00:00"
 }
