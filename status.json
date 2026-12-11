@@ -181,6 +181,7 @@
   "f4b743648f13:1796949936",
   "f4b743648f13:1796952249",
   "f5dbada45bb8:1796951855",
+  "f5dbada45bb8:1796953113",
   "f83dc8619d13:1796938225",
   "f83dc8619d13:1796947019",
   "fdbc66d96cce:1796937969"
@@ -189,12 +190,12 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
-   "silithus": "Silithus",
    "blastedlands": "Blasted Lands",
+   "silithus": "Silithus",
    "scholomance": "Scholomance",
-   "ironforge": "Ironforge",
-   "stormwind": "Stormwind",
    "everlook": "Everlook",
+   "stormwind": "Stormwind",
+   "ironforge": "Ironforge",
    "moonglade": "Moonglade"
   },
   "gone": [
@@ -316,5 +317,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:37:45+00:00"
+ "updated": "2026-12-11T01:38:55+00:00"
 }
