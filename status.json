@@ -7,6 +7,7 @@
   "everlook",
   "gadgetzan",
   "hyjal",
+  "loch",
   "moonglade",
   "nijel",
   "sbarrens",
@@ -44,11 +45,10 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "73bb07a8ee31:1796947616",
-  "7633a115894a:1796960276",
   "7633a115894a:1796965148",
   "76ebe6f499d4:1796965720",
   "76ebe6f499d4:1796965829",
+  "76ebe6f499d4:1796965978",
   "77cefd0011e9:1796959584",
   "781c5f415e7f:1796951319",
   "781c5f415e7f:1796954653",
@@ -173,6 +173,7 @@
   "da04b70b3130:1796962068",
   "db418c85b594:1796957994",
   "de07a3ef11a2:1796965830",
+  "de07a3ef11a2:1796965979",
   "e22d2d6fc2d1:1796952629",
   "e4d219d85db9:1796958357",
   "e619a7bbb9c4:1796957236",
@@ -200,12 +201,12 @@
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
    "moonglade": "Moonglade",
-   "ironforge": "Ironforge",
-   "blastedlands": "Blasted Lands",
-   "scholomance": "Scholomance",
    "everlook": "Everlook",
+   "silithus": "Silithus",
+   "scholomance": "Scholomance",
+   "ironforge": "Ironforge",
    "stormwind": "Stormwind",
-   "silithus": "Silithus"
+   "blastedlands": "Blasted Lands"
   },
   "gone": [
    "online",
@@ -326,5 +327,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T05:11:01+00:00"
+ "updated": "2026-12-11T05:13:42+00:00"
 }
