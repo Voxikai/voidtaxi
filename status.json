@@ -2,6 +2,7 @@
  "service": "online",
  "open": [
   "brm",
+  "darnassus",
   "diremaul",
   "everlook",
   "gadgetzan",
@@ -39,7 +40,6 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
-  "17a75a31b46e:1796937805",
   "19f833a4d9a5:1796951202",
   "1e11b8fffe65:1796951802",
   "1f97260e7e75:1796947335",
@@ -186,6 +186,7 @@
   "f4b743648f13:1796952249",
   "f5dbada45bb8:1796951855",
   "f5dbada45bb8:1796953113",
+  "f71ee43b4abf:1796957472",
   "f83dc8619d13:1796938225",
   "f83dc8619d13:1796947019",
   "fdbc66d96cce:1796937969"
@@ -194,13 +195,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
-   "moonglade": "Moonglade",
-   "everlook": "Everlook",
+   "blastedlands": "Blasted Lands",
    "silithus": "Silithus",
    "scholomance": "Scholomance",
-   "ironforge": "Ironforge",
+   "everlook": "Everlook",
    "stormwind": "Stormwind",
-   "blastedlands": "Blasted Lands"
+   "ironforge": "Ironforge",
+   "moonglade": "Moonglade"
   },
   "gone": [
    "online",
@@ -283,15 +284,15 @@
     -8822.5,
     643.8
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -321,5 +322,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T02:51:04+00:00"
+ "updated": "2026-12-11T02:52:12+00:00"
 }
