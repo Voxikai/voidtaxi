@@ -2,12 +2,12 @@
  "service": "online",
  "open": [
   "bootybay",
-  "brm",
   "darnassus",
   "everlook",
   "gadgetzan",
   "lightshope",
   "loch",
+  "moonglade",
   "nijel",
   "sbarrens",
   "stonetalon",
@@ -324,5 +324,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T03:22:12+00:00"
+ "updated": "2026-12-11T03:24:06+00:00"
 }
