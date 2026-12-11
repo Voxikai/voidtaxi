@@ -11,7 +11,8 @@
   "moonglade",
   "nijel",
   "silithus",
-  "stormwind"
+  "stormwind",
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "4g",
@@ -324,5 +325,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T04:57:16+00:00"
+ "updated": "2026-12-11T04:58:27+00:00"
 }
