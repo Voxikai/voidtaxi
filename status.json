@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "bootybay",
-  "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
@@ -13,7 +12,6 @@
   "sbarrens",
   "stonetalon",
   "stormwind",
-  "theramore",
   "thoradin"
  ],
  "prices": {
@@ -63,6 +61,7 @@
   "28889386ebd0:1796949258",
   "28889386ebd0:1796949401",
   "2c445f983e61:1796950963",
+  "2c445f983e61:1796953055",
   "2d7910173592:1796947203",
   "2de50b61bb26:1796949677",
   "2e208de1a8ef:1796946558",
@@ -317,5 +316,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:36:34+00:00"
+ "updated": "2026-12-11T01:37:45+00:00"
 }
