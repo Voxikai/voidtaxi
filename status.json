@@ -13,6 +13,7 @@
   "sbarrens",
   "stonetalon",
   "stormwind",
+  "theramore",
   "thoradin"
  ],
  "prices": {
@@ -326,5 +327,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T05:29:25+00:00"
+ "updated": "2026-12-11T05:30:37+00:00"
 }
