@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "bootybay",
   "brm",
   "darnassus",
   "diremaul",
@@ -327,5 +326,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T05:28:18+00:00"
+ "updated": "2026-12-11T05:29:25+00:00"
 }
