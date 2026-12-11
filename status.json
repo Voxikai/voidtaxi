@@ -9,6 +9,7 @@
   "hyjal",
   "ironforge",
   "lightshope",
+  "loch",
   "nijel",
   "sbarrens",
   "silithus",
@@ -92,6 +93,7 @@
   "6d4ef8522eda:1796950143",
   "6e390f1aec72:1796951427",
   "6e390f1aec72:1796951539",
+  "6e390f1aec72:1796951631",
   "7120f2985115:1796946422",
   "7120f2985115:1796947418",
   "73bb07a8ee31:1796947616",
@@ -107,6 +109,7 @@
   "837f9249dd2b:1796947916",
   "838625fdcabb:1796951331",
   "838625fdcabb:1796951538",
+  "838625fdcabb:1796951631",
   "83cf0a9603ec:1796947284",
   "848607e45f39:1796946148",
   "8620ceb09367:1796946671",
@@ -142,7 +145,6 @@
   "c5899be9f80c:1796931139",
   "c5899be9f80c:1796935666",
   "c5899be9f80c:1796947305",
-  "c6abc40f841c:1796930007",
   "c6cbd498ac91:1796946212",
   "c6cbd498ac91:1796950582",
   "c9ff42711c48:1796932657",
@@ -171,13 +173,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
+   "moonglade": "Moonglade",
+   "ironforge": "Ironforge",
    "blastedlands": "Blasted Lands",
-   "silithus": "Silithus",
    "scholomance": "Scholomance",
    "everlook": "Everlook",
    "stormwind": "Stormwind",
-   "ironforge": "Ironforge",
-   "moonglade": "Moonglade"
+   "silithus": "Silithus"
   },
   "gone": [
    "online",
@@ -260,15 +262,15 @@
     -8822.5,
     643.8
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -298,5 +300,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:13:04+00:00"
+ "updated": "2026-12-11T01:14:16+00:00"
 }
