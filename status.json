@@ -1,7 +1,7 @@
 {
  "service": "online",
  "open": [
-  "blackmawportal",
+  "everlook",
   "gadgetzan",
   "hyjal",
   "ironforge",
@@ -193,13 +193,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
+   "moonglade": "Moonglade",
+   "everlook": "Everlook",
    "silithus": "Silithus",
-   "blastedlands": "Blasted Lands",
    "scholomance": "Scholomance",
    "ironforge": "Ironforge",
    "stormwind": "Stormwind",
-   "everlook": "Everlook",
-   "moonglade": "Moonglade"
+   "blastedlands": "Blasted Lands"
   },
   "gone": [
    "online",
@@ -282,15 +282,15 @@
     -8822.5,
     643.8
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -320,5 +320,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T06:38:54+00:00"
+ "updated": "2026-12-11T06:40:07+00:00"
 }
