@@ -2,14 +2,14 @@
  "service": "online",
  "open": [
   "bootybay",
+  "brm",
   "everlook",
   "gadgetzan",
   "hyjal",
   "ironforge",
   "lightshope",
   "moonglade",
-  "stormwind",
-  "thoradin"
+  "stormwind"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -172,6 +172,7 @@
   "d2f09a58ceba:1796949284",
   "d2f09a58ceba:1796949367",
   "d403bdb5b53a:1796948001",
+  "d403bdb5b53a:1796953486",
   "dbaf689d362a:1796934994",
   "defd50032762:1796934256",
   "e22d2d6fc2d1:1796952629",
@@ -192,13 +193,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
+   "moonglade": "Moonglade",
+   "ironforge": "Ironforge",
    "blastedlands": "Blasted Lands",
-   "silithus": "Silithus",
    "scholomance": "Scholomance",
    "everlook": "Everlook",
    "stormwind": "Stormwind",
-   "ironforge": "Ironforge",
-   "moonglade": "Moonglade"
+   "silithus": "Silithus"
   },
   "gone": [
    "online",
@@ -281,15 +282,15 @@
     -8822.5,
     643.8
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -319,5 +320,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:44:42+00:00"
+ "updated": "2026-12-11T01:45:50+00:00"
 }
