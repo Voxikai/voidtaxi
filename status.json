@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "bootybay",
-  "dalaran",
   "darnassus",
   "diremaul",
   "everlook",
@@ -325,5 +324,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T04:38:12+00:00"
+ "updated": "2026-12-11T04:39:19+00:00"
 }
