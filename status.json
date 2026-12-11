@@ -9,8 +9,7 @@
   "lightshope",
   "moonglade",
   "nijel",
-  "stormwind",
-  "theramore"
+  "stormwind"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -261,5 +260,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T00:16:56+00:00"
+ "updated": "2026-12-11T00:18:08+00:00"
 }
