@@ -1,7 +1,6 @@
 {
  "service": "online",
  "open": [
-  "brm",
   "darnassus",
   "diremaul",
   "everlook",
@@ -322,5 +321,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T02:52:12+00:00"
+ "updated": "2026-12-11T02:53:21+00:00"
 }
