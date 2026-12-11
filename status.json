@@ -4,7 +4,6 @@
   "brm",
   "dalaran",
   "darnassus",
-  "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
@@ -326,5 +325,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T02:32:29+00:00"
+ "updated": "2026-12-11T02:33:35+00:00"
 }
