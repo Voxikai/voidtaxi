@@ -9,7 +9,8 @@
   "ironforge",
   "lightshope",
   "nijel",
-  "stormwind"
+  "stormwind",
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "3g",
@@ -40,6 +41,7 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
+  "08724fad2ebe:1796954112",
   "09d97cef67a6:1796936162",
   "0e10bd3ddd01:1796948745",
   "12788445cb5d:1796953782",
@@ -178,7 +180,6 @@
   "dbaf689d362a:1796934994",
   "defd50032762:1796934256",
   "e22d2d6fc2d1:1796952629",
-  "e6db025b8a67:1796932510",
   "e9063b75f2a2:1796947768",
   "ee6c6e77a39a:1796947591",
   "ee6c6e77a39a:1796949868",
@@ -322,5 +323,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:53:59+00:00"
+ "updated": "2026-12-11T01:55:29+00:00"
 }
