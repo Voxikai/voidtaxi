@@ -2,7 +2,6 @@
  "service": "online",
  "open": [
   "brm",
-  "dalaran",
   "darnassus",
   "diremaul",
   "everlook",
@@ -13,6 +12,7 @@
   "nijel",
   "sbarrens",
   "silithus",
+  "stonetalon",
   "stormwind",
   "theramore"
  ],
@@ -91,6 +91,7 @@
   "6b25240e8414:1796949856",
   "6d4ef8522eda:1796950143",
   "6e390f1aec72:1796951427",
+  "6e390f1aec72:1796951539",
   "7120f2985115:1796946422",
   "7120f2985115:1796947418",
   "73bb07a8ee31:1796947616",
@@ -105,6 +106,7 @@
   "8147daed8533:1796936772",
   "837f9249dd2b:1796947916",
   "838625fdcabb:1796951331",
+  "838625fdcabb:1796951538",
   "83cf0a9603ec:1796947284",
   "848607e45f39:1796946148",
   "8620ceb09367:1796946671",
@@ -169,13 +171,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
-   "moonglade": "Moonglade",
-   "everlook": "Everlook",
+   "blastedlands": "Blasted Lands",
    "silithus": "Silithus",
    "scholomance": "Scholomance",
-   "ironforge": "Ironforge",
+   "everlook": "Everlook",
    "stormwind": "Stormwind",
-   "blastedlands": "Blasted Lands"
+   "ironforge": "Ironforge",
+   "moonglade": "Moonglade"
   },
   "gone": [
    "online",
@@ -258,15 +260,15 @@
     -8822.5,
     643.8
    ],
-   "hyjal": [
-    1,
-    5117.5,
-    -3384.5
-   ],
    "brm": [
     0,
     -7572.6,
     -1118.5
+   ],
+   "hyjal": [
+    1,
+    5117.5,
+    -3384.5
    ],
    "darnassus": [
     1,
@@ -296,5 +298,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T01:11:52+00:00"
+ "updated": "2026-12-11T01:13:04+00:00"
 }
