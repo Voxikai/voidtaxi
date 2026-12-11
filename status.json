@@ -8,8 +8,7 @@
   "ironforge",
   "lightshope",
   "stormwind",
-  "theramore",
-  "thoradin"
+  "theramore"
  ],
  "prices": {
   "blackmawportal": "4g",
@@ -322,5 +321,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T05:44:02+00:00"
+ "updated": "2026-12-11T05:45:08+00:00"
 }
