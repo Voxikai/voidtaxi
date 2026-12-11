@@ -1,6 +1,7 @@
 {
  "service": "online",
  "open": [
+  "bootybay",
   "brm",
   "darnassus",
   "diremaul",
@@ -105,7 +106,6 @@
   "7e0fb4e5e556:1796950991",
   "7f6fdf1b6b94:1796951795",
   "7f6fdf1b6b94:1796953374",
-  "8147daed8533:1796936772",
   "837f9249dd2b:1796947916",
   "838625fdcabb:1796951331",
   "838625fdcabb:1796951538",
@@ -176,6 +176,7 @@
   "da04b70b3130:1796954016",
   "db418c85b594:1796957994",
   "e22d2d6fc2d1:1796952629",
+  "e4d219d85db9:1796958357",
   "e619a7bbb9c4:1796957236",
   "e9063b75f2a2:1796947768",
   "e96aecb95840:1796958233",
@@ -195,13 +196,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
+   "moonglade": "Moonglade",
+   "ironforge": "Ironforge",
    "blastedlands": "Blasted Lands",
-   "silithus": "Silithus",
    "scholomance": "Scholomance",
    "everlook": "Everlook",
    "stormwind": "Stormwind",
-   "ironforge": "Ironforge",
-   "moonglade": "Moonglade"
+   "silithus": "Silithus"
   },
   "gone": [
    "online",
@@ -284,15 +285,15 @@
     -8822.5,
     643.8
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -322,5 +323,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T03:05:13+00:00"
+ "updated": "2026-12-11T03:06:26+00:00"
 }
