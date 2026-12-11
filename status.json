@@ -1,7 +1,6 @@
 {
  "service": "offline",
  "open": [
-  "diremaul",
   "everlook",
   "gadgetzan",
   "hyjal",
@@ -320,5 +319,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T06:47:21+00:00"
+ "updated": "2026-12-11T06:48:32+00:00"
 }
