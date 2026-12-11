@@ -16,14 +16,14 @@
   "thoradin"
  ],
  "prices": {
-  "blackmawportal": "3g",
-  "blastedlands": "3g",
+  "blackmawportal": "4g",
+  "blastedlands": "4g",
   "bootybay": "3g",
-  "brm": "3g",
+  "brm": "4g",
   "chain": "16g",
   "dalaran": "3g",
   "darnassus": "3g",
-  "diremaul": "3g",
+  "diremaul": "4g",
   "everlook": "3g",
   "feralasfp": "2g",
   "gadgetzan": "3g",
@@ -44,6 +44,7 @@
  },
  "desk": "Voidtaxi Booking",
  "done": [
+  "129bd00f1b2e:1796952395",
   "12dbfd892602:1796954282",
   "14828e116f41:1796955026",
   "14f66bdd8695:1796953930",
@@ -181,7 +182,6 @@
   "d403bdb5b53a:1796953486",
   "da04b70b3130:1796954016",
   "dbaf689d362a:1796934994",
-  "defd50032762:1796934256",
   "e22d2d6fc2d1:1796952629",
   "e9063b75f2a2:1796947768",
   "ee6c6e77a39a:1796947591",
@@ -326,5 +326,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T02:23:36+00:00"
+ "updated": "2026-12-11T02:24:46+00:00"
 }
