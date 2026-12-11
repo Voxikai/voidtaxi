@@ -80,6 +80,7 @@
   "7120f2985115:1796947418",
   "71cb8e208869:1796928124",
   "71cb8e208869:1796928143",
+  "73bb07a8ee31:1796947616",
   "7b7e8bee9962:1796931265",
   "802d6b4101bb:1796936509",
   "8147daed8533:1796936772",
@@ -102,6 +103,7 @@
   "b00817e5d8a2:1796933440",
   "b1d45cf237cb:1796934098",
   "b1d45cf237cb:1796938077",
+  "b76c0ffa0afb:1796947625",
   "c4984fa8320c:1796927035",
   "c517d0b39a46:1796929661",
   "c5899be9f80c:1796931139",
@@ -117,6 +119,7 @@
   "dbaf689d362a:1796934994",
   "defd50032762:1796934256",
   "e6db025b8a67:1796932510",
+  "ee6c6e77a39a:1796947591",
   "f4b743648f13:1796935704",
   "f83dc8619d13:1796938225",
   "f83dc8619d13:1796947019",
@@ -126,13 +129,13 @@
   "made": {
    "gadgetzan": "Gadgetzan",
    "blackmawportal": "Blackmaw (Portal)",
+   "moonglade": "Moonglade",
+   "everlook": "Everlook",
    "silithus": "Silithus",
-   "blastedlands": "Blasted Lands",
    "scholomance": "Scholomance",
    "ironforge": "Ironforge",
    "stormwind": "Stormwind",
-   "everlook": "Everlook",
-   "moonglade": "Moonglade"
+   "blastedlands": "Blasted Lands"
   },
   "gone": [
    "online",
@@ -215,15 +218,15 @@
     -8822.5,
     643.8
    ],
-   "brm": [
-    0,
-    -7572.6,
-    -1118.5
-   ],
    "hyjal": [
     1,
     5117.5,
     -3384.5
+   ],
+   "brm": [
+    0,
+    -7572.6,
+    -1118.5
    ],
    "darnassus": [
     1,
@@ -253,5 +256,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T00:04:11+00:00"
+ "updated": "2026-12-11T00:07:29+00:00"
 }
