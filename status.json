@@ -1,8 +1,6 @@
 {
  "service": "offline",
- "open": [
-  "gadgetzan"
- ],
+ "open": [],
  "prices": {
   "blackmawportal": "4g",
   "blastedlands": "4g",
@@ -314,5 +312,5 @@
   }
  },
  "silo": "1::Alliance",
- "updated": "2026-12-11T07:15:21+00:00"
+ "updated": "2026-12-11T07:16:31+00:00"
 }
