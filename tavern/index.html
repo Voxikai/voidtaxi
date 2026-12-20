@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tavern · Summons, crafting, groups and guilds on WoW Forever</title>
+<meta name="description" content="The Tavern (formerly Voidtaxi): summons, mage portals, crafting, dungeon, raid and battleground groups, an armory, quest sharing and guild recruiting on WoW Forever. One addon, two-way ratings.">
+<meta property="og:title" content="The Tavern · formerly Voidtaxi">
+<meta property="og:description" content="Summons, portals, crafting, groups, armory, quests and guilds on WoW Forever, in one addon.">
+<meta property="og:image" content="https://voidtaxi.com/tavern/home.webp">
+<link rel="icon" href="logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root {
+  --bg: #140f0a; --bg2: #1d1610; --card: #241b13; --line: #3a2d1f;
+  --ink: #f3ece2; --muted: #b5a690; --gold: #f2c45a; --amber: #e0913a; --void: #9d6bff; --fel: #7dff8a;
+  --display: "Cinzel", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); font: 17px/1.55 var(--body);
+  background: radial-gradient(1100px 560px at 75% -10%, #3a2412 0%, transparent 60%), radial-gradient(800px 500px at 10% 0%, #241638 0%, transparent 60%), var(--bg); }
+a { color: var(--gold); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px 60px; }
+nav.top { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; font-size: .92rem; }
+nav.top a { color: var(--muted); text-decoration: none; }
+nav.top a:hover { color: var(--ink); }
+.hero { text-align: center; padding: 30px 0 10px; }
+.hero img.logo { width: 128px; height: 128px; border-radius: 22px; box-shadow: 0 10px 40px #0008, 0 0 0 1px var(--line); }
+h1 { font-family: var(--display); font-weight: 800; letter-spacing: .1em; font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 14px 0 0;
+  background: linear-gradient(180deg, #fff3d6 10%, var(--gold) 90%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.formerly { color: var(--muted); font-size: .95rem; letter-spacing: .04em; margin-top: 2px; }
+.tag { max-width: 62ch; margin: 14px auto 0; font-size: 1.12rem; color: #e2d6c4; }
+.community { display: inline-block; margin-top: 16px; padding: 6px 16px; border-radius: 99px; border: 1px solid #5c4526; background: #2a1f12; color: var(--gold); font-weight: 600; font-size: .95rem; }
+.ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+.btn { display: inline-block; padding: 11px 22px; border-radius: 99px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+.btn.main { background: var(--gold); color: #1a1208; }
+.btn.main:hover { background: #ffd57a; }
+.btn.discord { border: 1px solid #5865f2; color: #d6d9ff; background: #1b1d3a; }
+.btn.discord:hover { background: #252a55; }
+.sub { color: var(--muted); font-size: .88rem; margin-top: 10px; }
+kbd { font: 500 .85em var(--mono); background: #0f0b07; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; color: var(--ink); }
+.shot-hero { margin: 34px auto 0; max-width: 980px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 20px 60px #000a; }
+.shot-hero img { display: block; width: 100%; height: auto; }
+h2 { font-family: var(--display); font-weight: 600; letter-spacing: .06em; font-size: 1.55rem; margin: 0 0 6px; color: #fff3d6; }
+section { margin-top: 64px; }
+.lead { color: var(--muted); margin: 0 0 22px; max-width: 70ch; }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.qcard { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.qcard h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.qcard p { margin: 0; color: var(--muted); font-size: .95rem; }
+.feat { display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px; align-items: center; margin-top: 44px; }
+.feat:nth-of-type(even) { grid-template-columns: 1.25fr 1fr; }
+.feat:nth-of-type(even) .txt { order: 2; }
+.feat .txt h3 { font-family: var(--display); letter-spacing: .05em; font-size: 1.3rem; margin: 0 0 4px; color: var(--gold); }
+.feat .txt .kicker { color: var(--muted); font-size: .9rem; margin: 0 0 10px; }
+.feat ul { margin: 0; padding-left: 20px; }
+.feat li { margin: 5px 0; }
+.feat .pic { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 12px 40px #0009; background: #000; }
+.feat .pic img { display: block; width: 100%; height: auto; }
+.badge { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #1a1208; background: var(--gold); border-radius: 4px; padding: 1px 6px; margin-left: 8px; vertical-align: middle; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.vt { background: linear-gradient(135deg, #22163a, #1a1328); border: 1px solid #3a2b58; border-radius: 14px; padding: 22px 24px; }
+.vt h2 { color: #e2d2ff; }
+.vt p { margin: 6px 0; color: #cfc4e2; }
+.vt a { color: #c9a8ff; }
+footer { margin-top: 70px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; text-align: center; }
+@media (max-width: 820px) {
+  .feat, .feat:nth-of-type(even) { grid-template-columns: 1fr; }
+  .feat:nth-of-type(even) .txt { order: 0; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a href="/tavern/" style="font-family:Cinzel,serif;color:#f2c45a;letter-spacing:.08em">THE TAVERN</a>
+    <span><a href="#features">Features</a> · <a href="#providers">Offer services</a> · <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Discord</a></span>
+  </nav>
+
+  <header class="hero">
+    <img class="logo" src="logo.webp" alt="The Tavern logo" width="128" height="128">
+    <h1>THE TAVERN</h1>
+    <div class="formerly">formerly Voidtaxi</div>
+    <p class="tag">Summons, mage portals, crafting, dungeon, raid and battleground groups, an armory, quest sharing and guild recruiting on WoW Forever. One addon, with two-way ratings so you know who's good.</p>
+    <div class="community">Join a community with nearly 20,000 downloads</div>
+    <div class="ctas">
+      <a class="btn main" href="https://www.curseforge.com/wow/addons/voidtaxi" target="_blank" rel="noopener">Get The Tavern on CurseForge</a>
+      <a class="btn discord" href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Join the Discord</a>
+    </div>
+    <p class="sub">Already using Voidtaxi? Just update in the CurseForge app. Your reputation and summon count come with you.</p>
+    <div class="shot-hero"><img src="home.webp" alt="The Tavern home screen in game" width="1340" height="965"></div>
+  </header>
+
+  <section id="start">
+    <h2>Two ways in</h2>
+    <p class="lead">No commands to learn. Everything is buttons.</p>
+    <div class="quick">
+      <div class="qcard"><h3>Open your map</h3><p>Press <kbd>M</kbd>. Summon stops, portal cities and open dungeon and raid groups show as pins. Hover for prices, click to book. Works with OpenMap.</p></div>
+      <div class="qcard"><h3>Open The Tavern</h3><p>Type <kbd>/tav</kbd> or click the minimap button. Pick what you need on the left: Travel, Crafting, Dungeons, Raids, Battlegrounds, Quests or Guilds.</p></div>
+      <div class="qcard"><h3>Ratings go both ways</h3><p>Every service is rated by both sides on the WoW rep scale, so good providers and good customers rise to the top.</p></div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Everything in one window</h2>
+    <p class="lead">Each lane has a Find side and an Offer side. Use it for whatever you need today, on whatever character you're on.</p>
+
+    <div class="feat">
+      <div class="txt">
+        <h3>Travel</h3><p class="kicker">Warlock summons and mage portals</p>
+        <ul>
+          <li>Summons from anywhere, including the Sleeping Bag chain</li>
+          <li>Mage portals to the capitals</li>
+          <li>See the price and the provider's rep before you book</li>
+          <li>Nothing listed? <b>Ask everyone</b> and the first provider to answer takes it</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="travel.webp" alt="Travel lane with summon offers" width="1340" height="965"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <h3>Crafting</h3><p class="kicker">Find a crafter, or sell your own</p>
+        <ul>
+          <li>Search every crafter's recipes by name</li>
+          <li>Cooldowns like Mooncloth and transmutes</li>
+          <li>List every recipe you know in one click, with a price per recipe</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="crafting-offer.webp" alt="Crafting offers with every recipe listed" width="1340" height="965"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <h3>Dungeons, Raids, Battlegrounds</h3><p class="kicker">A group finder that's better than chat</p>
+        <ul>
+          <li>List a group or join one as tank, healer or DPS</li>
+          <li>Filter by your level and groups that want your class and spec</li>
+          <li><b>Hire instead:</b> a tank, a healer or a full dungeon run</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="dungeons.webp" alt="Dungeon group finder" width="1340" height="965"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <h3>Armory <span class="badge">New</span></h3><p class="kicker">Know who you're grouping with</p>
+        <ul>
+          <li>Click any group leader or applicant to open their character snapshot</li>
+          <li>Level, rep, average item level</li>
+          <li>Every equipped item, with full tooltips</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="armory.webp" alt="Character snapshot showing equipped gear" width="1370" height="955"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <h3>Quests</h3><p class="kicker">Get a quest shared with you</p>
+        <ul>
+          <li>Search a quest and players who have it answer in seconds</li>
+          <li>Share your own quests with one switch</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="quests.webp" alt="Quest sharing" width="1340" height="965"></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <h3>Guilds</h3><p class="kicker">Matchmaking for players and guilds</p>
+        <ul>
+          <li>Say what you want: raiding, dungeons, PvP, playstyle, how serious, spec, voice chat, and the days and times you play</li>
+          <li>Get matched, browse every guild, or see guilds seen in chat</li>
+          <li>Guild leaders post a listing and recruit</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="guilds.webp" alt="Guild matchmaking form" width="1340" height="965"></div>
+    </div>
+  </section>
+
+  <section id="providers">
+    <h2>Offer your own services</h2>
+    <p class="lead">Any player can sell summons, portals, crafts, tank or heal runs. Prices float between a community floor and ceiling.</p>
+    <div class="feat">
+      <div class="txt">
+        <h3>My Business</h3><p class="kicker">Every offer, one inbox</p>
+        <ul>
+          <li>All your offers on every lane, plus one inbox for bookings</li>
+          <li>Pause, edit or go offline per character</li>
+          <li>Leads, Bookings and Earnings to track your work</li>
+          <li>Crew Desk and Summon circle for multiboxers and summon crews, with clicker shares</li>
+          <li>Reputation and a Leaderboard</li>
+        </ul>
+      </div>
+      <div class="pic"><img src="my-business.webp" alt="My Business with travel and crafting offers" width="1340" height="965"></div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2>Help and feedback</h2>
+    <div class="quick">
+      <div class="qcard"><h3>Report a bug</h3><p>Press <b>Report a bug</b> at the top of The Tavern. It writes the report for you.</p></div>
+      <div class="qcard"><h3>Guided tour</h3><p>A short tour on first launch, plus help under <b>Settings and help</b>.</p></div>
+      <div class="qcard"><h3>Stay up to date</h3><p>You'll get a notice in game when a new version is out.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="vt">
+      <h2>Voidtaxi lives on</h2>
+      <p>Voidtaxi summon crews are in The Tavern too, and your Voidtaxi rep and summon count carried over.</p>
+      <p>Summons are booked in game now: press <kbd>M</kbd> and click a summon pin, or open <kbd>/tav</kbd> → Travel.</p>
+    </div>
+  </section>
+
+  <footer>
+    The Tavern talks only to other Tavern players over hidden addon channels. It never posts in public chat for you.<br>
+    Made by Vox · <a href="https://discord.gg/RH8f8y8MFb" target="_blank" rel="noopener">Discord</a> · <a href="https://www.curseforge.com/wow/addons/voidtaxi" target="_blank" rel="noopener">CurseForge</a>
+  </footer>
+</div>
+</body>
+</html>
